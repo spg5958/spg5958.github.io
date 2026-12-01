@@ -1,0 +1,3373 @@
+Engine: RAM-first Dijkstra; mode=staged; up to 1000 COMPLETE paths through ALL stable goals; stage quotas=[100, 100, 1000]; graph=auto; frontier=auto; RAM spill trigger=40 GiB; merged stage queues=True
+Stage 1/3: First stable ESTABLISHED; cap=100 TOTAL; pipelined Dijkstra
+Stage 1/3 found 1/100: total cost=3; visible firings=3
+Stage 2/3: Server closed (TIME_WAIT or CLOSE); cap=100 TOTAL; pipelined Dijkstra
+Stage 1/3 found 2/100: total cost=3; visible firings=3
+  Stage 1/3: Generating successors: prefix_cost=2; added_cost=2; queued=15,739; contexts=8,658; pairs=256,437; storage=memory; pruned=249,464; peak_ram=291MB
+Stage 1/3 found 3/100: total cost=4; visible firings=3
+  Stage 2/3: Expanded=7; queued=26; contexts=53; pairs=36; storage=memory; pruned=0; peak_ram=344MB
+Stage 1/3 found 4/100: total cost=4; visible firings=3
+  Stage 1/3: Generating successors: prefix_cost=2; added_cost=2; queued=27,248; contexts=33,445; pairs=274,185; storage=memory; pruned=250,992; peak_ram=394MB
+Stage 1/3 found 5/100: total cost=4; visible firings=3
+Stage 1/3 found 6/100: total cost=4; visible firings=3
+Stage 2/3 found 1/100: total cost=5; visible firings=4
+Stage 3/3: Second stable ESTABLISHED; cap=1,000 TOTAL; pipelined Dijkstra
+Stage 2/3 found 2/100: total cost=5; visible firings=4
+Stage 2/3 found 3/100: total cost=5; visible firings=4
+Stage 2/3 found 4/100: total cost=5; visible firings=4
+Stage 2/3 found 5/100: total cost=5; visible firings=4
+Stage 2/3 found 6/100: total cost=5; visible firings=4
+Stage 2/3 found 7/100: total cost=5; visible firings=4
+Stage 2/3 found 8/100: total cost=5; visible firings=4
+Stage 2/3 found 9/100: total cost=5; visible firings=4
+Stage 2/3 found 10/100: total cost=5; visible firings=4
+Stage 2/3 found 11/100: total cost=5; visible firings=4
+Stage 2/3 found 12/100: total cost=5; visible firings=4
+Stage 2/3 found 13/100: total cost=5; visible firings=4
+Stage 2/3 found 14/100: total cost=5; visible firings=4
+  Stage 2/3: Expanded=689; queued=3,851; contexts=7,225; pairs=7,220; storage=memory; pruned=0; peak_ram=453MB
+Stage 2/3 found 15/100: total cost=5; visible firings=4
+Stage 2/3 found 16/100: total cost=5; visible firings=4
+Stage 2/3 found 17/100: total cost=5; visible firings=4
+Stage 2/3 found 18/100: total cost=5; visible firings=4
+Stage 2/3 found 19/100: total cost=5; visible firings=4
+Stage 2/3 found 20/100: total cost=5; visible firings=4
+Stage 2/3 found 21/100: total cost=5; visible firings=4
+Stage 2/3 found 22/100: total cost=5; visible firings=4
+Stage 2/3 found 23/100: total cost=5; visible firings=4
+Stage 2/3 found 24/100: total cost=5; visible firings=4
+Stage 2/3 found 25/100: total cost=5; visible firings=4
+Stage 2/3 found 26/100: total cost=5; visible firings=4
+Stage 2/3 found 27/100: total cost=5; visible firings=4
+Stage 2/3 found 28/100: total cost=5; visible firings=4
+Stage 2/3 found 29/100: total cost=5; visible firings=4
+Stage 2/3 found 30/100: total cost=5; visible firings=4
+Stage 2/3 found 31/100: total cost=5; visible firings=4
+Stage 2/3 found 32/100: total cost=5; visible firings=4
+Stage 2/3 found 33/100: total cost=5; visible firings=5
+Stage 2/3 found 34/100: total cost=5; visible firings=4
+Stage 2/3 found 35/100: total cost=5; visible firings=4
+Stage 2/3 found 36/100: total cost=5; visible firings=4
+Stage 2/3 found 37/100: total cost=5; visible firings=4
+Stage 2/3 found 38/100: total cost=5; visible firings=4
+Stage 2/3 found 39/100: total cost=5; visible firings=4
+Stage 2/3 found 40/100: total cost=5; visible firings=4
+Stage 2/3 found 41/100: total cost=5; visible firings=4
+Stage 2/3 found 42/100: total cost=5; visible firings=4
+Stage 2/3 found 43/100: total cost=5; visible firings=4
+Stage 2/3 found 44/100: total cost=5; visible firings=4
+Stage 2/3 found 45/100: total cost=5; visible firings=4
+Stage 2/3 found 46/100: total cost=5; visible firings=4
+Stage 2/3 found 47/100: total cost=5; visible firings=4
+Stage 2/3 found 48/100: total cost=5; visible firings=4
+Stage 2/3 found 49/100: total cost=5; visible firings=4
+Stage 2/3 found 50/100: total cost=5; visible firings=4
+Stage 2/3 found 51/100: total cost=5; visible firings=4
+Stage 2/3 found 52/100: total cost=5; visible firings=4
+Stage 2/3 found 53/100: total cost=5; visible firings=4
+Stage 2/3 found 54/100: total cost=5; visible firings=4
+Stage 2/3 found 55/100: total cost=5; visible firings=4
+Stage 2/3 found 56/100: total cost=5; visible firings=4
+Stage 2/3 found 57/100: total cost=5; visible firings=4
+Stage 2/3 found 58/100: total cost=5; visible firings=4
+Stage 2/3 found 59/100: total cost=5; visible firings=4
+Stage 2/3 found 60/100: total cost=5; visible firings=4
+Stage 2/3 found 61/100: total cost=5; visible firings=4
+Stage 2/3 found 62/100: total cost=5; visible firings=4
+Stage 2/3 found 63/100: total cost=5; visible firings=4
+Stage 2/3 found 64/100: total cost=5; visible firings=4
+Stage 2/3 found 65/100: total cost=5; visible firings=4
+Stage 2/3 found 66/100: total cost=5; visible firings=5
+Stage 1/3 found 7/100: total cost=5; visible firings=4
+Stage 1/3 found 8/100: total cost=5; visible firings=4
+Stage 1/3 found 9/100: total cost=5; visible firings=4
+Stage 1/3 found 10/100: total cost=5; visible firings=4
+Stage 1/3 found 11/100: total cost=5; visible firings=4
+Stage 1/3 found 12/100: total cost=5; visible firings=4
+Stage 1/3 found 13/100: total cost=5; visible firings=4
+Stage 1/3 found 14/100: total cost=5; visible firings=4
+Stage 1/3 found 15/100: total cost=5; visible firings=4
+Stage 1/3 found 16/100: total cost=5; visible firings=4
+Stage 1/3 found 17/100: total cost=5; visible firings=4
+Stage 1/3 found 18/100: total cost=5; visible firings=4
+Stage 1/3 found 19/100: total cost=5; visible firings=4
+Stage 1/3 found 20/100: total cost=5; visible firings=4
+Stage 1/3 found 21/100: total cost=5; visible firings=4
+Stage 1/3 found 22/100: total cost=5; visible firings=4
+Stage 1/3 found 23/100: total cost=5; visible firings=4
+Stage 1/3 found 24/100: total cost=5; visible firings=4
+Stage 1/3 found 25/100: total cost=5; visible firings=4
+Stage 1/3 found 26/100: total cost=5; visible firings=4
+Stage 1/3 found 27/100: total cost=5; visible firings=4
+Stage 1/3 found 28/100: total cost=5; visible firings=4
+Stage 1/3 found 29/100: total cost=5; visible firings=4
+Stage 1/3 found 30/100: total cost=5; visible firings=4
+Stage 1/3 found 31/100: total cost=5; visible firings=4
+Stage 1/3 found 32/100: total cost=5; visible firings=4
+Stage 1/3 found 33/100: total cost=5; visible firings=4
+Stage 1/3 found 34/100: total cost=5; visible firings=4
+Stage 1/3 found 35/100: total cost=5; visible firings=4
+Stage 1/3 found 36/100: total cost=5; visible firings=4
+Stage 1/3 found 37/100: total cost=5; visible firings=4
+Stage 1/3 found 38/100: total cost=5; visible firings=4
+Stage 1/3 found 39/100: total cost=5; visible firings=4
+Stage 1/3 found 40/100: total cost=5; visible firings=4
+Stage 1/3 found 41/100: total cost=5; visible firings=4
+Stage 1/3 found 42/100: total cost=5; visible firings=4
+Stage 1/3 found 43/100: total cost=5; visible firings=4
+Stage 1/3 found 44/100: total cost=5; visible firings=4
+Stage 1/3 found 45/100: total cost=5; visible firings=4
+Stage 1/3 found 46/100: total cost=5; visible firings=4
+Stage 1/3 found 47/100: total cost=5; visible firings=4
+Stage 1/3 found 48/100: total cost=5; visible firings=4
+Stage 1/3 found 49/100: total cost=5; visible firings=4
+Stage 1/3 found 50/100: total cost=5; visible firings=4
+Stage 1/3 found 51/100: total cost=5; visible firings=4
+Stage 1/3 found 52/100: total cost=5; visible firings=4
+Stage 1/3 found 53/100: total cost=5; visible firings=4
+Stage 1/3 found 54/100: total cost=5; visible firings=4
+Stage 1/3 found 55/100: total cost=5; visible firings=4
+Stage 1/3 found 56/100: total cost=5; visible firings=4
+Stage 1/3 found 57/100: total cost=5; visible firings=4
+Stage 1/3 found 58/100: total cost=5; visible firings=4
+Stage 1/3 found 59/100: total cost=5; visible firings=4
+Stage 1/3 found 60/100: total cost=5; visible firings=4
+Stage 1/3 found 61/100: total cost=5; visible firings=4
+Stage 1/3 found 62/100: total cost=5; visible firings=4
+Stage 1/3 found 63/100: total cost=5; visible firings=4
+Stage 1/3 found 64/100: total cost=5; visible firings=4
+Stage 1/3 found 65/100: total cost=5; visible firings=4
+Stage 1/3 found 66/100: total cost=5; visible firings=4
+Stage 1/3 found 67/100: total cost=5; visible firings=4
+Stage 1/3 found 68/100: total cost=5; visible firings=4
+Stage 1/3 found 69/100: total cost=5; visible firings=4
+Stage 1/3 found 70/100: total cost=5; visible firings=4
+Stage 1/3 found 71/100: total cost=5; visible firings=4
+Stage 1/3 found 72/100: total cost=5; visible firings=4
+Stage 1/3 found 73/100: total cost=5; visible firings=4
+Stage 1/3 found 74/100: total cost=5; visible firings=4
+Stage 1/3 found 75/100: total cost=5; visible firings=4
+Stage 1/3 found 76/100: total cost=5; visible firings=4
+Stage 1/3 found 77/100: total cost=5; visible firings=4
+Stage 1/3 found 78/100: total cost=5; visible firings=4
+Stage 1/3 found 79/100: total cost=5; visible firings=4
+Stage 1/3 found 80/100: total cost=5; visible firings=4
+Stage 1/3 found 81/100: total cost=5; visible firings=4
+Stage 1/3 found 82/100: total cost=5; visible firings=4
+Stage 1/3 found 83/100: total cost=5; visible firings=4
+Stage 1/3 found 84/100: total cost=5; visible firings=4
+Stage 1/3 found 85/100: total cost=5; visible firings=4
+Stage 1/3 found 86/100: total cost=5; visible firings=4
+Stage 1/3 found 87/100: total cost=5; visible firings=4
+Stage 1/3 found 88/100: total cost=5; visible firings=4
+Stage 1/3 found 89/100: total cost=5; visible firings=4
+Stage 1/3 found 90/100: total cost=5; visible firings=4
+Stage 1/3 found 91/100: total cost=5; visible firings=4
+Stage 1/3 found 92/100: total cost=5; visible firings=4
+Stage 1/3 found 93/100: total cost=5; visible firings=4
+Stage 1/3 found 94/100: total cost=5; visible firings=4
+Stage 1/3 found 95/100: total cost=5; visible firings=4
+Stage 1/3 found 96/100: total cost=5; visible firings=4
+Stage 1/3 found 97/100: total cost=5; visible firings=4
+Stage 1/3 found 98/100: total cost=5; visible firings=4
+Stage 1/3 found 99/100: total cost=5; visible firings=4
+Stage 1/3 found 100/100: total cost=5; visible firings=4
+Stage 2/3 found 67/100: total cost=6; visible firings=4
+Stage 2/3 found 68/100: total cost=6; visible firings=4
+Stage 2/3 found 69/100: total cost=6; visible firings=4
+Stage 2/3 found 70/100: total cost=6; visible firings=4
+Stage 2/3 found 71/100: total cost=6; visible firings=4
+Stage 2/3 found 72/100: total cost=6; visible firings=4
+Stage 2/3 found 73/100: total cost=6; visible firings=4
+Stage 2/3 found 74/100: total cost=6; visible firings=4
+Stage 2/3 found 75/100: total cost=6; visible firings=4
+Stage 2/3 found 76/100: total cost=6; visible firings=4
+Stage 2/3 found 77/100: total cost=6; visible firings=4
+Stage 2/3 found 78/100: total cost=6; visible firings=4
+Stage 2/3 found 79/100: total cost=6; visible firings=4
+Stage 2/3 found 80/100: total cost=6; visible firings=4
+Stage 2/3 found 81/100: total cost=6; visible firings=4
+Stage 2/3 found 82/100: total cost=6; visible firings=4
+Stage 2/3 found 83/100: total cost=6; visible firings=4
+Stage 2/3 found 84/100: total cost=6; visible firings=4
+Stage 2/3 found 85/100: total cost=6; visible firings=4
+Stage 2/3 found 86/100: total cost=6; visible firings=4
+Stage 2/3 found 87/100: total cost=6; visible firings=4
+Stage 2/3 found 88/100: total cost=6; visible firings=4
+Stage 2/3 found 89/100: total cost=6; visible firings=4
+Stage 2/3 found 90/100: total cost=6; visible firings=4
+Stage 2/3 found 91/100: total cost=6; visible firings=4
+Stage 2/3 found 92/100: total cost=6; visible firings=4
+Stage 2/3 found 93/100: total cost=6; visible firings=4
+Stage 2/3 found 94/100: total cost=6; visible firings=4
+Stage 2/3 found 95/100: total cost=6; visible firings=4
+Stage 2/3 found 96/100: total cost=6; visible firings=4
+Stage 2/3 found 97/100: total cost=6; visible firings=4
+Stage 2/3 found 98/100: total cost=6; visible firings=4
+Stage 2/3 found 99/100: total cost=6; visible firings=5
+  Stage 2/3: Generating successors: prefix_cost=4; added_cost=2; queued=27,697; contexts=29,765; pairs=37,424; storage=memory; pruned=5,636; peak_ram=645MB
+Stage 2/3 found 100/100: total cost=6; visible firings=5
+  Stage 3/3: Expanded=232; queued=862; contexts=4,069; pairs=9,168; storage=memory; pruned=0; peak_ram=650MB
+  Stage 1/3: Generating successors: prefix_cost=2; added_cost=4; queued=41,145; contexts=37,457; pairs=316,281; storage=memory; pruned=263,856; peak_ram=650MB
+  Stage 3/3: Expanded=16,411; queued=65,617; contexts=16,469; pairs=269,392; storage=memory; pruned=0; peak_ram=980MB
+  Stage 3/3: Expanded=40,576; queued=162,785; contexts=16,469; pairs=663,680; storage=memory; pruned=0; peak_ram=1,436MB
+  Stage 2/3: Generating successors: prefix_cost=4; added_cost=3; queued=25,793; contexts=29,765; pairs=50,416; storage=memory; pruned=5,636; peak_ram=1,730MB
+  Stage 1/3: Generating successors: prefix_cost=3; added_cost=4; queued=28,091; contexts=37,457; pairs=316,281; storage=memory; pruned=263,856; peak_ram=1,731MB
+  Stage 3/3: Expanded=63,178; queued=252,950; contexts=16,469; pairs=1,020,960; storage=memory; pruned=0; peak_ram=1,872MB
+Stage 3/3 found 1/1000: total cost=8; visible firings=7
+Found 1/1000: cost=8; visible firings=7
+  Replaying candidate 1: visited=1; queued=1; contexts=1
+Saved result 1: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 2/1000: total cost=8; visible firings=7
+Found 2/1000: cost=8; visible firings=7
+Saved result 2: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 3/1000: total cost=8; visible firings=7
+Found 3/1000: cost=8; visible firings=7
+Saved result 3: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 4/1000: total cost=8; visible firings=7
+Found 4/1000: cost=8; visible firings=7
+Saved result 4: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 5/1000: total cost=8; visible firings=7
+Found 5/1000: cost=8; visible firings=7
+Saved result 5: 4 colored variants; HTML=True; JSON=True
+  Stage 3/3: Generating successors: prefix_cost=7; added_cost=1; queued=309,634; contexts=19,199; pairs=1,243,924; storage=memory; pruned=0; peak_ram=2,186MB
+Stage 3/3 found 6/1000: total cost=8; visible firings=7
+Found 6/1000: cost=8; visible firings=7
+Saved result 6: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 7/1000: total cost=8; visible firings=7
+Found 7/1000: cost=8; visible firings=7
+Saved result 7: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 8/1000: total cost=8; visible firings=7
+Found 8/1000: cost=8; visible firings=7
+Saved result 8: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 9/1000: total cost=8; visible firings=7
+Found 9/1000: cost=8; visible firings=7
+Saved result 9: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 10/1000: total cost=8; visible firings=7
+Found 10/1000: cost=8; visible firings=7
+Saved result 10: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 11/1000: total cost=8; visible firings=7
+Found 11/1000: cost=8; visible firings=7
+Saved result 11: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 12/1000: total cost=8; visible firings=7
+Found 12/1000: cost=8; visible firings=7
+Saved result 12: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 13/1000: total cost=8; visible firings=7
+Found 13/1000: cost=8; visible firings=7
+Saved result 13: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 14/1000: total cost=8; visible firings=7
+Found 14/1000: cost=8; visible firings=7
+Saved result 14: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 15/1000: total cost=8; visible firings=7
+Found 15/1000: cost=8; visible firings=7
+Saved result 15: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 16/1000: total cost=8; visible firings=7
+Found 16/1000: cost=8; visible firings=7
+Saved result 16: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 17/1000: total cost=8; visible firings=7
+Found 17/1000: cost=8; visible firings=7
+Saved result 17: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 18/1000: total cost=8; visible firings=7
+Found 18/1000: cost=8; visible firings=7
+Saved result 18: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 19/1000: total cost=8; visible firings=7
+Found 19/1000: cost=8; visible firings=7
+Saved result 19: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 20/1000: total cost=8; visible firings=7
+Found 20/1000: cost=8; visible firings=7
+Saved result 20: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 21/1000: total cost=8; visible firings=7
+Found 21/1000: cost=8; visible firings=7
+Saved result 21: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 22/1000: total cost=8; visible firings=7
+Found 22/1000: cost=8; visible firings=7
+Saved result 22: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 23/1000: total cost=8; visible firings=7
+Found 23/1000: cost=8; visible firings=7
+Saved result 23: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 24/1000: total cost=8; visible firings=7
+Found 24/1000: cost=8; visible firings=7
+Saved result 24: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 25/1000: total cost=8; visible firings=7
+Found 25/1000: cost=8; visible firings=7
+Saved result 25: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 26/1000: total cost=8; visible firings=7
+Found 26/1000: cost=8; visible firings=7
+Saved result 26: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 27/1000: total cost=8; visible firings=7
+Found 27/1000: cost=8; visible firings=7
+Saved result 27: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 28/1000: total cost=8; visible firings=7
+Found 28/1000: cost=8; visible firings=7
+Saved result 28: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 29/1000: total cost=8; visible firings=7
+Found 29/1000: cost=8; visible firings=7
+Saved result 29: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 30/1000: total cost=8; visible firings=7
+Found 30/1000: cost=8; visible firings=7
+Saved result 30: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 31/1000: total cost=8; visible firings=7
+Found 31/1000: cost=8; visible firings=7
+Saved result 31: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 32/1000: total cost=8; visible firings=7
+Found 32/1000: cost=8; visible firings=7
+Saved result 32: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 33/1000: total cost=8; visible firings=7
+Found 33/1000: cost=8; visible firings=7
+Saved result 33: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 34/1000: total cost=8; visible firings=7
+Found 34/1000: cost=8; visible firings=7
+Saved result 34: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 35/1000: total cost=8; visible firings=7
+Found 35/1000: cost=8; visible firings=7
+Saved result 35: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 36/1000: total cost=8; visible firings=7
+Found 36/1000: cost=8; visible firings=7
+Saved result 36: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 37/1000: total cost=8; visible firings=7
+Found 37/1000: cost=8; visible firings=7
+Saved result 37: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 38/1000: total cost=8; visible firings=7
+Found 38/1000: cost=8; visible firings=7
+Saved result 38: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 39/1000: total cost=8; visible firings=7
+Found 39/1000: cost=8; visible firings=7
+Saved result 39: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 40/1000: total cost=8; visible firings=7
+Found 40/1000: cost=8; visible firings=7
+Saved result 40: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 41/1000: total cost=8; visible firings=7
+Found 41/1000: cost=8; visible firings=7
+Saved result 41: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 42/1000: total cost=8; visible firings=7
+Found 42/1000: cost=8; visible firings=7
+Saved result 42: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 43/1000: total cost=8; visible firings=7
+Found 43/1000: cost=8; visible firings=7
+Saved result 43: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 44/1000: total cost=8; visible firings=7
+Found 44/1000: cost=8; visible firings=7
+Saved result 44: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 45/1000: total cost=8; visible firings=7
+Found 45/1000: cost=8; visible firings=7
+Saved result 45: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 46/1000: total cost=8; visible firings=7
+Found 46/1000: cost=8; visible firings=7
+Saved result 46: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 47/1000: total cost=8; visible firings=7
+Found 47/1000: cost=8; visible firings=7
+Saved result 47: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 48/1000: total cost=8; visible firings=7
+Found 48/1000: cost=8; visible firings=7
+Saved result 48: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 49/1000: total cost=8; visible firings=7
+Found 49/1000: cost=8; visible firings=7
+Saved result 49: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 50/1000: total cost=8; visible firings=7
+Found 50/1000: cost=8; visible firings=7
+Saved result 50: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 51/1000: total cost=8; visible firings=7
+Found 51/1000: cost=8; visible firings=7
+Saved result 51: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 52/1000: total cost=8; visible firings=7
+Found 52/1000: cost=8; visible firings=7
+Saved result 52: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 53/1000: total cost=8; visible firings=7
+Found 53/1000: cost=8; visible firings=7
+Saved result 53: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 54/1000: total cost=8; visible firings=7
+Found 54/1000: cost=8; visible firings=7
+Saved result 54: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 55/1000: total cost=8; visible firings=7
+Found 55/1000: cost=8; visible firings=7
+Saved result 55: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 56/1000: total cost=8; visible firings=7
+Found 56/1000: cost=8; visible firings=7
+Saved result 56: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 57/1000: total cost=8; visible firings=7
+Found 57/1000: cost=8; visible firings=7
+Saved result 57: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 58/1000: total cost=8; visible firings=7
+Found 58/1000: cost=8; visible firings=7
+Saved result 58: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 59/1000: total cost=8; visible firings=7
+Found 59/1000: cost=8; visible firings=7
+Saved result 59: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 60/1000: total cost=8; visible firings=7
+Found 60/1000: cost=8; visible firings=7
+Saved result 60: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 61/1000: total cost=8; visible firings=7
+Found 61/1000: cost=8; visible firings=7
+Saved result 61: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 62/1000: total cost=8; visible firings=7
+Found 62/1000: cost=8; visible firings=7
+Saved result 62: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 63/1000: total cost=8; visible firings=7
+Found 63/1000: cost=8; visible firings=7
+Saved result 63: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 64/1000: total cost=8; visible firings=7
+Found 64/1000: cost=8; visible firings=7
+Saved result 64: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 65/1000: total cost=8; visible firings=7
+Found 65/1000: cost=8; visible firings=7
+Saved result 65: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 66/1000: total cost=8; visible firings=7
+Found 66/1000: cost=8; visible firings=7
+Saved result 66: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 67/1000: total cost=8; visible firings=7
+Found 67/1000: cost=8; visible firings=7
+Saved result 67: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 68/1000: total cost=8; visible firings=7
+Found 68/1000: cost=8; visible firings=7
+Saved result 68: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 69/1000: total cost=8; visible firings=7
+Found 69/1000: cost=8; visible firings=7
+Saved result 69: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 70/1000: total cost=8; visible firings=7
+Found 70/1000: cost=8; visible firings=7
+Saved result 70: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 71/1000: total cost=8; visible firings=7
+Found 71/1000: cost=8; visible firings=7
+Saved result 71: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 72/1000: total cost=8; visible firings=7
+Found 72/1000: cost=8; visible firings=7
+Saved result 72: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 73/1000: total cost=8; visible firings=7
+Found 73/1000: cost=8; visible firings=7
+Saved result 73: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 74/1000: total cost=8; visible firings=7
+Found 74/1000: cost=8; visible firings=7
+Saved result 74: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 75/1000: total cost=8; visible firings=7
+Found 75/1000: cost=8; visible firings=7
+Saved result 75: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 76/1000: total cost=8; visible firings=7
+Found 76/1000: cost=8; visible firings=7
+Saved result 76: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 77/1000: total cost=8; visible firings=7
+Found 77/1000: cost=8; visible firings=7
+Saved result 77: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 78/1000: total cost=8; visible firings=7
+Found 78/1000: cost=8; visible firings=7
+Saved result 78: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 79/1000: total cost=8; visible firings=7
+Found 79/1000: cost=8; visible firings=7
+Saved result 79: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 80/1000: total cost=8; visible firings=7
+Found 80/1000: cost=8; visible firings=7
+Saved result 80: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 81/1000: total cost=8; visible firings=7
+Found 81/1000: cost=8; visible firings=7
+Saved result 81: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 82/1000: total cost=8; visible firings=7
+Found 82/1000: cost=8; visible firings=7
+Saved result 82: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 83/1000: total cost=8; visible firings=7
+Found 83/1000: cost=8; visible firings=7
+Saved result 83: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 84/1000: total cost=8; visible firings=7
+Found 84/1000: cost=8; visible firings=7
+Saved result 84: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 85/1000: total cost=8; visible firings=7
+Found 85/1000: cost=8; visible firings=7
+Saved result 85: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 86/1000: total cost=8; visible firings=7
+Found 86/1000: cost=8; visible firings=7
+Saved result 86: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 87/1000: total cost=8; visible firings=7
+Found 87/1000: cost=8; visible firings=7
+Saved result 87: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 88/1000: total cost=8; visible firings=7
+Found 88/1000: cost=8; visible firings=7
+Saved result 88: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 89/1000: total cost=8; visible firings=7
+Found 89/1000: cost=8; visible firings=7
+Saved result 89: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 90/1000: total cost=8; visible firings=7
+Found 90/1000: cost=8; visible firings=7
+Saved result 90: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 91/1000: total cost=8; visible firings=7
+Found 91/1000: cost=8; visible firings=7
+Saved result 91: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 92/1000: total cost=8; visible firings=7
+Found 92/1000: cost=8; visible firings=7
+Saved result 92: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 93/1000: total cost=8; visible firings=7
+Found 93/1000: cost=8; visible firings=7
+Saved result 93: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 94/1000: total cost=8; visible firings=7
+Found 94/1000: cost=8; visible firings=7
+Saved result 94: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 95/1000: total cost=8; visible firings=7
+Found 95/1000: cost=8; visible firings=7
+Saved result 95: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 96/1000: total cost=8; visible firings=7
+Found 96/1000: cost=8; visible firings=7
+Saved result 96: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 97/1000: total cost=8; visible firings=7
+Found 97/1000: cost=8; visible firings=7
+Saved result 97: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 98/1000: total cost=8; visible firings=7
+Found 98/1000: cost=8; visible firings=7
+Saved result 98: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 99/1000: total cost=8; visible firings=7
+Found 99/1000: cost=8; visible firings=7
+Saved result 99: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 100/1000: total cost=8; visible firings=7
+Found 100/1000: cost=8; visible firings=7
+Saved result 100: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 101/1000: total cost=8; visible firings=7
+Found 101/1000: cost=8; visible firings=7
+Saved result 101: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 102/1000: total cost=8; visible firings=7
+Found 102/1000: cost=8; visible firings=7
+Saved result 102: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 103/1000: total cost=8; visible firings=7
+Found 103/1000: cost=8; visible firings=7
+Saved result 103: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 104/1000: total cost=8; visible firings=7
+Found 104/1000: cost=8; visible firings=7
+Saved result 104: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 105/1000: total cost=8; visible firings=7
+Found 105/1000: cost=8; visible firings=7
+Saved result 105: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 106/1000: total cost=8; visible firings=7
+Found 106/1000: cost=8; visible firings=7
+Saved result 106: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 107/1000: total cost=8; visible firings=7
+Found 107/1000: cost=8; visible firings=7
+Saved result 107: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 108/1000: total cost=8; visible firings=7
+Found 108/1000: cost=8; visible firings=7
+Saved result 108: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 109/1000: total cost=8; visible firings=7
+Found 109/1000: cost=8; visible firings=7
+Saved result 109: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 110/1000: total cost=8; visible firings=7
+Found 110/1000: cost=8; visible firings=7
+Saved result 110: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 111/1000: total cost=8; visible firings=7
+Found 111/1000: cost=8; visible firings=7
+Saved result 111: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 112/1000: total cost=8; visible firings=7
+Found 112/1000: cost=8; visible firings=7
+Saved result 112: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 113/1000: total cost=8; visible firings=7
+Found 113/1000: cost=8; visible firings=7
+Saved result 113: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 114/1000: total cost=8; visible firings=7
+Found 114/1000: cost=8; visible firings=7
+  Replaying candidate 114: visited=1; queued=1; contexts=1,481
+Saved result 114: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 115/1000: total cost=8; visible firings=7
+Found 115/1000: cost=8; visible firings=7
+Saved result 115: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 116/1000: total cost=8; visible firings=7
+Found 116/1000: cost=8; visible firings=7
+Saved result 116: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 117/1000: total cost=8; visible firings=7
+Found 117/1000: cost=8; visible firings=7
+Saved result 117: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 118/1000: total cost=8; visible firings=7
+Found 118/1000: cost=8; visible firings=7
+Saved result 118: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 119/1000: total cost=8; visible firings=7
+Found 119/1000: cost=8; visible firings=7
+Saved result 119: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 120/1000: total cost=8; visible firings=7
+Found 120/1000: cost=8; visible firings=7
+Saved result 120: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 121/1000: total cost=8; visible firings=7
+Found 121/1000: cost=8; visible firings=7
+Saved result 121: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 122/1000: total cost=8; visible firings=7
+Found 122/1000: cost=8; visible firings=7
+Saved result 122: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 123/1000: total cost=8; visible firings=7
+Found 123/1000: cost=8; visible firings=7
+Saved result 123: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 124/1000: total cost=8; visible firings=7
+Found 124/1000: cost=8; visible firings=7
+Saved result 124: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 125/1000: total cost=8; visible firings=7
+Found 125/1000: cost=8; visible firings=7
+Saved result 125: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 126/1000: total cost=8; visible firings=7
+Found 126/1000: cost=8; visible firings=7
+Saved result 126: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 127/1000: total cost=8; visible firings=7
+Found 127/1000: cost=8; visible firings=7
+Saved result 127: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 128/1000: total cost=8; visible firings=7
+Found 128/1000: cost=8; visible firings=7
+Saved result 128: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 129/1000: total cost=8; visible firings=7
+Found 129/1000: cost=8; visible firings=7
+Saved result 129: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 130/1000: total cost=8; visible firings=7
+Found 130/1000: cost=8; visible firings=7
+Saved result 130: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 131/1000: total cost=8; visible firings=7
+Found 131/1000: cost=8; visible firings=7
+Saved result 131: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 132/1000: total cost=8; visible firings=7
+Found 132/1000: cost=8; visible firings=7
+Saved result 132: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 133/1000: total cost=8; visible firings=7
+Found 133/1000: cost=8; visible firings=7
+Saved result 133: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 134/1000: total cost=8; visible firings=7
+Found 134/1000: cost=8; visible firings=7
+Saved result 134: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 135/1000: total cost=8; visible firings=7
+Found 135/1000: cost=8; visible firings=7
+Saved result 135: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 136/1000: total cost=8; visible firings=7
+Found 136/1000: cost=8; visible firings=7
+Saved result 136: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 137/1000: total cost=8; visible firings=7
+Found 137/1000: cost=8; visible firings=7
+Saved result 137: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 138/1000: total cost=8; visible firings=7
+Found 138/1000: cost=8; visible firings=7
+Saved result 138: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 139/1000: total cost=8; visible firings=7
+Found 139/1000: cost=8; visible firings=7
+Saved result 139: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 140/1000: total cost=8; visible firings=7
+Found 140/1000: cost=8; visible firings=7
+Saved result 140: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 141/1000: total cost=8; visible firings=7
+Found 141/1000: cost=8; visible firings=7
+Saved result 141: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 142/1000: total cost=8; visible firings=7
+Found 142/1000: cost=8; visible firings=7
+Saved result 142: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 143/1000: total cost=8; visible firings=7
+Found 143/1000: cost=8; visible firings=7
+Saved result 143: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 144/1000: total cost=8; visible firings=7
+Found 144/1000: cost=8; visible firings=7
+Saved result 144: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 145/1000: total cost=8; visible firings=7
+Found 145/1000: cost=8; visible firings=7
+Saved result 145: 4 colored variants; HTML=True; JSON=True
+  Stage 3/3: Expanded=81,496; queued=310,837; contexts=19,333; pairs=1,328,324; storage=memory; pruned=173,592; peak_ram=2,294MB
+Stage 3/3 found 146/1000: total cost=8; visible firings=7
+Found 146/1000: cost=8; visible firings=7
+Saved result 146: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 147/1000: total cost=8; visible firings=7
+Found 147/1000: cost=8; visible firings=7
+Saved result 147: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 148/1000: total cost=8; visible firings=7
+Found 148/1000: cost=8; visible firings=7
+Saved result 148: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 149/1000: total cost=8; visible firings=7
+Found 149/1000: cost=8; visible firings=7
+Saved result 149: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 150/1000: total cost=8; visible firings=7
+Found 150/1000: cost=8; visible firings=7
+Saved result 150: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 151/1000: total cost=8; visible firings=7
+Found 151/1000: cost=8; visible firings=7
+Saved result 151: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 152/1000: total cost=8; visible firings=7
+Found 152/1000: cost=8; visible firings=7
+Saved result 152: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 153/1000: total cost=8; visible firings=7
+Found 153/1000: cost=8; visible firings=7
+Saved result 153: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 154/1000: total cost=8; visible firings=7
+Found 154/1000: cost=8; visible firings=7
+Saved result 154: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 155/1000: total cost=8; visible firings=7
+Found 155/1000: cost=8; visible firings=7
+Saved result 155: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 156/1000: total cost=8; visible firings=7
+Found 156/1000: cost=8; visible firings=7
+Saved result 156: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 157/1000: total cost=8; visible firings=7
+Found 157/1000: cost=8; visible firings=7
+Saved result 157: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 158/1000: total cost=8; visible firings=7
+Found 158/1000: cost=8; visible firings=7
+Saved result 158: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 159/1000: total cost=8; visible firings=7
+Found 159/1000: cost=8; visible firings=7
+Saved result 159: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 160/1000: total cost=8; visible firings=7
+Found 160/1000: cost=8; visible firings=7
+Saved result 160: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 161/1000: total cost=8; visible firings=7
+Found 161/1000: cost=8; visible firings=7
+Saved result 161: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 162/1000: total cost=8; visible firings=7
+Found 162/1000: cost=8; visible firings=7
+Saved result 162: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 163/1000: total cost=8; visible firings=7
+Found 163/1000: cost=8; visible firings=7
+Saved result 163: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 164/1000: total cost=8; visible firings=7
+Found 164/1000: cost=8; visible firings=7
+Saved result 164: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 165/1000: total cost=8; visible firings=7
+Found 165/1000: cost=8; visible firings=7
+Saved result 165: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 166/1000: total cost=8; visible firings=7
+Found 166/1000: cost=8; visible firings=7
+Saved result 166: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 167/1000: total cost=8; visible firings=7
+Found 167/1000: cost=8; visible firings=7
+Saved result 167: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 168/1000: total cost=8; visible firings=7
+Found 168/1000: cost=8; visible firings=7
+Saved result 168: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 169/1000: total cost=8; visible firings=7
+Found 169/1000: cost=8; visible firings=7
+Saved result 169: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 170/1000: total cost=8; visible firings=7
+Found 170/1000: cost=8; visible firings=7
+Saved result 170: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 171/1000: total cost=8; visible firings=7
+Found 171/1000: cost=8; visible firings=7
+Saved result 171: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 172/1000: total cost=8; visible firings=7
+Found 172/1000: cost=8; visible firings=7
+Saved result 172: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 173/1000: total cost=8; visible firings=7
+Found 173/1000: cost=8; visible firings=7
+Saved result 173: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 174/1000: total cost=8; visible firings=7
+Found 174/1000: cost=8; visible firings=7
+Saved result 174: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 175/1000: total cost=8; visible firings=7
+Found 175/1000: cost=8; visible firings=7
+Saved result 175: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 176/1000: total cost=8; visible firings=7
+Found 176/1000: cost=8; visible firings=7
+Saved result 176: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 177/1000: total cost=8; visible firings=7
+Found 177/1000: cost=8; visible firings=7
+Saved result 177: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 178/1000: total cost=8; visible firings=7
+Found 178/1000: cost=8; visible firings=7
+Saved result 178: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 179/1000: total cost=8; visible firings=7
+Found 179/1000: cost=8; visible firings=7
+Saved result 179: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 180/1000: total cost=8; visible firings=7
+Found 180/1000: cost=8; visible firings=7
+Saved result 180: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 181/1000: total cost=8; visible firings=7
+Found 181/1000: cost=8; visible firings=7
+Saved result 181: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 182/1000: total cost=8; visible firings=7
+Found 182/1000: cost=8; visible firings=7
+Saved result 182: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 183/1000: total cost=8; visible firings=7
+Found 183/1000: cost=8; visible firings=7
+Saved result 183: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 184/1000: total cost=8; visible firings=7
+Found 184/1000: cost=8; visible firings=7
+Saved result 184: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 185/1000: total cost=8; visible firings=7
+Found 185/1000: cost=8; visible firings=7
+Saved result 185: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 186/1000: total cost=8; visible firings=7
+Found 186/1000: cost=8; visible firings=7
+Saved result 186: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 187/1000: total cost=8; visible firings=7
+Found 187/1000: cost=8; visible firings=7
+Saved result 187: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 188/1000: total cost=8; visible firings=7
+Found 188/1000: cost=8; visible firings=7
+Saved result 188: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 189/1000: total cost=8; visible firings=7
+Found 189/1000: cost=8; visible firings=7
+Saved result 189: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 190/1000: total cost=8; visible firings=7
+Found 190/1000: cost=8; visible firings=7
+Saved result 190: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 191/1000: total cost=8; visible firings=7
+Found 191/1000: cost=8; visible firings=7
+Saved result 191: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 192/1000: total cost=8; visible firings=7
+Found 192/1000: cost=8; visible firings=7
+Saved result 192: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 193/1000: total cost=8; visible firings=7
+Found 193/1000: cost=8; visible firings=7
+Saved result 193: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 194/1000: total cost=8; visible firings=7
+Found 194/1000: cost=8; visible firings=7
+Saved result 194: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 195/1000: total cost=8; visible firings=7
+Found 195/1000: cost=8; visible firings=7
+Saved result 195: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 196/1000: total cost=8; visible firings=7
+Found 196/1000: cost=8; visible firings=7
+Saved result 196: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 197/1000: total cost=8; visible firings=7
+Found 197/1000: cost=8; visible firings=7
+Saved result 197: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 198/1000: total cost=8; visible firings=7
+Found 198/1000: cost=8; visible firings=7
+Saved result 198: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 199/1000: total cost=8; visible firings=7
+Found 199/1000: cost=8; visible firings=7
+Saved result 199: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 200/1000: total cost=8; visible firings=7
+Found 200/1000: cost=8; visible firings=7
+Saved result 200: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 201/1000: total cost=8; visible firings=7
+Found 201/1000: cost=8; visible firings=7
+Saved result 201: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 202/1000: total cost=8; visible firings=7
+Found 202/1000: cost=8; visible firings=7
+Saved result 202: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 203/1000: total cost=8; visible firings=7
+Found 203/1000: cost=8; visible firings=7
+Saved result 203: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 204/1000: total cost=8; visible firings=7
+Found 204/1000: cost=8; visible firings=7
+Saved result 204: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 205/1000: total cost=8; visible firings=7
+Found 205/1000: cost=8; visible firings=7
+  Replaying candidate 205: visited=1; queued=1; contexts=2,229
+Saved result 205: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 206/1000: total cost=8; visible firings=7
+Found 206/1000: cost=8; visible firings=7
+Saved result 206: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 207/1000: total cost=8; visible firings=7
+Found 207/1000: cost=8; visible firings=7
+Saved result 207: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 208/1000: total cost=8; visible firings=7
+Found 208/1000: cost=8; visible firings=7
+Saved result 208: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 209/1000: total cost=8; visible firings=7
+Found 209/1000: cost=8; visible firings=7
+Saved result 209: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 210/1000: total cost=8; visible firings=7
+Found 210/1000: cost=8; visible firings=7
+Saved result 210: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 211/1000: total cost=8; visible firings=7
+Found 211/1000: cost=8; visible firings=7
+Saved result 211: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 212/1000: total cost=8; visible firings=7
+Found 212/1000: cost=8; visible firings=7
+Saved result 212: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 213/1000: total cost=8; visible firings=7
+Found 213/1000: cost=8; visible firings=7
+Saved result 213: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 214/1000: total cost=8; visible firings=7
+Found 214/1000: cost=8; visible firings=7
+Saved result 214: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 215/1000: total cost=8; visible firings=7
+Found 215/1000: cost=8; visible firings=7
+Saved result 215: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 216/1000: total cost=8; visible firings=7
+Found 216/1000: cost=8; visible firings=7
+Saved result 216: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 217/1000: total cost=8; visible firings=7
+Found 217/1000: cost=8; visible firings=7
+Saved result 217: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 218/1000: total cost=8; visible firings=7
+Found 218/1000: cost=8; visible firings=7
+Saved result 218: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 219/1000: total cost=8; visible firings=7
+Found 219/1000: cost=8; visible firings=7
+Saved result 219: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 220/1000: total cost=8; visible firings=7
+Found 220/1000: cost=8; visible firings=7
+Saved result 220: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 221/1000: total cost=8; visible firings=7
+Found 221/1000: cost=8; visible firings=7
+Saved result 221: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 222/1000: total cost=8; visible firings=7
+Found 222/1000: cost=8; visible firings=7
+Saved result 222: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 223/1000: total cost=8; visible firings=7
+Found 223/1000: cost=8; visible firings=7
+Saved result 223: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 224/1000: total cost=8; visible firings=7
+Found 224/1000: cost=8; visible firings=7
+Saved result 224: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 225/1000: total cost=8; visible firings=7
+Found 225/1000: cost=8; visible firings=7
+Saved result 225: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 226/1000: total cost=8; visible firings=7
+Found 226/1000: cost=8; visible firings=7
+Saved result 226: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 227/1000: total cost=8; visible firings=7
+Found 227/1000: cost=8; visible firings=7
+Saved result 227: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 228/1000: total cost=8; visible firings=7
+Found 228/1000: cost=8; visible firings=7
+Saved result 228: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 229/1000: total cost=8; visible firings=7
+Found 229/1000: cost=8; visible firings=7
+Saved result 229: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 230/1000: total cost=8; visible firings=7
+Found 230/1000: cost=8; visible firings=7
+Saved result 230: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 231/1000: total cost=8; visible firings=7
+Found 231/1000: cost=8; visible firings=7
+Saved result 231: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 232/1000: total cost=8; visible firings=7
+Found 232/1000: cost=8; visible firings=7
+Saved result 232: 4 colored variants; HTML=True; JSON=True
+  Stage 3/3: Expanded=82,510; queued=307,112; contexts=19,333; pairs=1,353,592; storage=memory; pruned=284,040; peak_ram=2,318MB
+Stage 3/3 found 233/1000: total cost=8; visible firings=7
+Found 233/1000: cost=8; visible firings=7
+Saved result 233: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 234/1000: total cost=8; visible firings=7
+Found 234/1000: cost=8; visible firings=7
+Saved result 234: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 235/1000: total cost=8; visible firings=7
+Found 235/1000: cost=8; visible firings=7
+Saved result 235: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 236/1000: total cost=8; visible firings=7
+Found 236/1000: cost=8; visible firings=7
+Saved result 236: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 237/1000: total cost=8; visible firings=7
+Found 237/1000: cost=8; visible firings=7
+Saved result 237: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 238/1000: total cost=8; visible firings=7
+Found 238/1000: cost=8; visible firings=7
+Saved result 238: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 239/1000: total cost=8; visible firings=7
+Found 239/1000: cost=8; visible firings=7
+Saved result 239: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 240/1000: total cost=8; visible firings=7
+Found 240/1000: cost=8; visible firings=7
+Saved result 240: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 241/1000: total cost=8; visible firings=7
+Found 241/1000: cost=8; visible firings=7
+Saved result 241: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 242/1000: total cost=8; visible firings=7
+Found 242/1000: cost=8; visible firings=7
+Saved result 242: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 243/1000: total cost=8; visible firings=7
+Found 243/1000: cost=8; visible firings=7
+Saved result 243: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 244/1000: total cost=8; visible firings=7
+Found 244/1000: cost=8; visible firings=7
+Saved result 244: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 245/1000: total cost=8; visible firings=7
+Found 245/1000: cost=8; visible firings=7
+Saved result 245: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 246/1000: total cost=8; visible firings=7
+Found 246/1000: cost=8; visible firings=7
+Saved result 246: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 247/1000: total cost=8; visible firings=7
+Found 247/1000: cost=8; visible firings=7
+Saved result 247: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 248/1000: total cost=8; visible firings=7
+Found 248/1000: cost=8; visible firings=7
+Saved result 248: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 249/1000: total cost=8; visible firings=7
+Found 249/1000: cost=8; visible firings=7
+Saved result 249: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 250/1000: total cost=8; visible firings=7
+Found 250/1000: cost=8; visible firings=7
+Saved result 250: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 251/1000: total cost=8; visible firings=7
+Found 251/1000: cost=8; visible firings=7
+Saved result 251: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 252/1000: total cost=8; visible firings=7
+Found 252/1000: cost=8; visible firings=7
+Saved result 252: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 253/1000: total cost=8; visible firings=7
+Found 253/1000: cost=8; visible firings=7
+Saved result 253: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 254/1000: total cost=8; visible firings=7
+Found 254/1000: cost=8; visible firings=7
+Saved result 254: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 255/1000: total cost=8; visible firings=7
+Found 255/1000: cost=8; visible firings=7
+Saved result 255: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 256/1000: total cost=8; visible firings=7
+Found 256/1000: cost=8; visible firings=7
+Saved result 256: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 257/1000: total cost=8; visible firings=8
+Found 257/1000: cost=8; visible firings=8
+Saved result 257: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 258/1000: total cost=8; visible firings=8
+Found 258/1000: cost=8; visible firings=8
+Saved result 258: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 259/1000: total cost=8; visible firings=8
+Found 259/1000: cost=8; visible firings=8
+Saved result 259: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 260/1000: total cost=8; visible firings=8
+Found 260/1000: cost=8; visible firings=8
+Saved result 260: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 261/1000: total cost=8; visible firings=8
+Found 261/1000: cost=8; visible firings=8
+Saved result 261: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 262/1000: total cost=8; visible firings=8
+Found 262/1000: cost=8; visible firings=8
+Saved result 262: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 263/1000: total cost=8; visible firings=8
+Found 263/1000: cost=8; visible firings=8
+Saved result 263: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 264/1000: total cost=8; visible firings=8
+Found 264/1000: cost=8; visible firings=8
+Saved result 264: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 265/1000: total cost=8; visible firings=7
+Found 265/1000: cost=8; visible firings=7
+Saved result 265: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 266/1000: total cost=8; visible firings=7
+Found 266/1000: cost=8; visible firings=7
+Saved result 266: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 267/1000: total cost=8; visible firings=7
+Found 267/1000: cost=8; visible firings=7
+Saved result 267: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 268/1000: total cost=8; visible firings=7
+Found 268/1000: cost=8; visible firings=7
+Saved result 268: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 269/1000: total cost=8; visible firings=7
+Found 269/1000: cost=8; visible firings=7
+Saved result 269: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 270/1000: total cost=8; visible firings=7
+Found 270/1000: cost=8; visible firings=7
+Saved result 270: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 271/1000: total cost=8; visible firings=7
+Found 271/1000: cost=8; visible firings=7
+Saved result 271: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 272/1000: total cost=8; visible firings=7
+Found 272/1000: cost=8; visible firings=7
+Saved result 272: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 273/1000: total cost=8; visible firings=7
+Found 273/1000: cost=8; visible firings=7
+Saved result 273: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 274/1000: total cost=8; visible firings=7
+Found 274/1000: cost=8; visible firings=7
+Saved result 274: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 275/1000: total cost=8; visible firings=7
+Found 275/1000: cost=8; visible firings=7
+Saved result 275: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 276/1000: total cost=8; visible firings=7
+Found 276/1000: cost=8; visible firings=7
+Saved result 276: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 277/1000: total cost=8; visible firings=7
+Found 277/1000: cost=8; visible firings=7
+Saved result 277: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 278/1000: total cost=8; visible firings=7
+Found 278/1000: cost=8; visible firings=7
+Saved result 278: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 279/1000: total cost=8; visible firings=7
+Found 279/1000: cost=8; visible firings=7
+Saved result 279: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 280/1000: total cost=8; visible firings=7
+Found 280/1000: cost=8; visible firings=7
+Saved result 280: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 281/1000: total cost=8; visible firings=7
+Found 281/1000: cost=8; visible firings=7
+Saved result 281: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 282/1000: total cost=8; visible firings=7
+Found 282/1000: cost=8; visible firings=7
+Saved result 282: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 283/1000: total cost=8; visible firings=7
+Found 283/1000: cost=8; visible firings=7
+Saved result 283: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 284/1000: total cost=8; visible firings=7
+Found 284/1000: cost=8; visible firings=7
+Saved result 284: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 285/1000: total cost=8; visible firings=7
+Found 285/1000: cost=8; visible firings=7
+Saved result 285: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 286/1000: total cost=8; visible firings=7
+Found 286/1000: cost=8; visible firings=7
+Saved result 286: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 287/1000: total cost=8; visible firings=7
+Found 287/1000: cost=8; visible firings=7
+Saved result 287: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 288/1000: total cost=8; visible firings=7
+Found 288/1000: cost=8; visible firings=7
+Saved result 288: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 289/1000: total cost=8; visible firings=7
+Found 289/1000: cost=8; visible firings=7
+Saved result 289: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 290/1000: total cost=8; visible firings=7
+Found 290/1000: cost=8; visible firings=7
+Saved result 290: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 291/1000: total cost=8; visible firings=7
+Found 291/1000: cost=8; visible firings=7
+Saved result 291: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 292/1000: total cost=8; visible firings=7
+Found 292/1000: cost=8; visible firings=7
+Saved result 292: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 293/1000: total cost=8; visible firings=7
+Found 293/1000: cost=8; visible firings=7
+Saved result 293: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 294/1000: total cost=8; visible firings=7
+Found 294/1000: cost=8; visible firings=7
+Saved result 294: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 295/1000: total cost=8; visible firings=7
+Found 295/1000: cost=8; visible firings=7
+Saved result 295: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 296/1000: total cost=8; visible firings=7
+Found 296/1000: cost=8; visible firings=7
+Saved result 296: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 297/1000: total cost=8; visible firings=7
+Found 297/1000: cost=8; visible firings=7
+Saved result 297: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 298/1000: total cost=8; visible firings=7
+Found 298/1000: cost=8; visible firings=7
+Saved result 298: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 299/1000: total cost=8; visible firings=7
+Found 299/1000: cost=8; visible firings=7
+Saved result 299: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 300/1000: total cost=8; visible firings=7
+Found 300/1000: cost=8; visible firings=7
+Saved result 300: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 301/1000: total cost=8; visible firings=7
+Found 301/1000: cost=8; visible firings=7
+  Replaying candidate 301: visited=1; queued=1; contexts=3,917
+Saved result 301: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 302/1000: total cost=8; visible firings=7
+Found 302/1000: cost=8; visible firings=7
+Saved result 302: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 303/1000: total cost=8; visible firings=7
+Found 303/1000: cost=8; visible firings=7
+Saved result 303: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 304/1000: total cost=8; visible firings=7
+Found 304/1000: cost=8; visible firings=7
+Saved result 304: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 305/1000: total cost=8; visible firings=7
+Found 305/1000: cost=8; visible firings=7
+Saved result 305: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 306/1000: total cost=8; visible firings=7
+Found 306/1000: cost=8; visible firings=7
+Saved result 306: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 307/1000: total cost=8; visible firings=7
+Found 307/1000: cost=8; visible firings=7
+Saved result 307: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 308/1000: total cost=8; visible firings=7
+Found 308/1000: cost=8; visible firings=7
+Saved result 308: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 309/1000: total cost=8; visible firings=7
+Found 309/1000: cost=8; visible firings=7
+Saved result 309: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 310/1000: total cost=8; visible firings=7
+Found 310/1000: cost=8; visible firings=7
+Saved result 310: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 311/1000: total cost=8; visible firings=7
+Found 311/1000: cost=8; visible firings=7
+Saved result 311: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 312/1000: total cost=8; visible firings=7
+Found 312/1000: cost=8; visible firings=7
+Saved result 312: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 313/1000: total cost=8; visible firings=7
+Found 313/1000: cost=8; visible firings=7
+Saved result 313: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 314/1000: total cost=8; visible firings=7
+Found 314/1000: cost=8; visible firings=7
+Saved result 314: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 315/1000: total cost=8; visible firings=7
+Found 315/1000: cost=8; visible firings=7
+Saved result 315: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 316/1000: total cost=8; visible firings=7
+Found 316/1000: cost=8; visible firings=7
+Saved result 316: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 317/1000: total cost=8; visible firings=7
+Found 317/1000: cost=8; visible firings=7
+Saved result 317: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 318/1000: total cost=8; visible firings=7
+Found 318/1000: cost=8; visible firings=7
+Saved result 318: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 319/1000: total cost=8; visible firings=7
+Found 319/1000: cost=8; visible firings=7
+Saved result 319: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 320/1000: total cost=8; visible firings=7
+Found 320/1000: cost=8; visible firings=7
+Saved result 320: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 321/1000: total cost=8; visible firings=7
+Found 321/1000: cost=8; visible firings=7
+Saved result 321: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 322/1000: total cost=8; visible firings=7
+Found 322/1000: cost=8; visible firings=7
+Saved result 322: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 323/1000: total cost=8; visible firings=7
+Found 323/1000: cost=8; visible firings=7
+Saved result 323: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 324/1000: total cost=8; visible firings=7
+Found 324/1000: cost=8; visible firings=7
+Saved result 324: 4 colored variants; HTML=True; JSON=True
+  Stage 3/3: Expanded=84,474; queued=305,649; contexts=19,333; pairs=1,395,952; storage=memory; pruned=416,472; peak_ram=2,356MB
+Stage 3/3 found 325/1000: total cost=8; visible firings=7
+Found 325/1000: cost=8; visible firings=7
+Saved result 325: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 326/1000: total cost=8; visible firings=7
+Found 326/1000: cost=8; visible firings=7
+Saved result 326: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 327/1000: total cost=8; visible firings=7
+Found 327/1000: cost=8; visible firings=7
+Saved result 327: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 328/1000: total cost=8; visible firings=7
+Found 328/1000: cost=8; visible firings=7
+Saved result 328: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 329/1000: total cost=8; visible firings=7
+Found 329/1000: cost=8; visible firings=7
+Saved result 329: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 330/1000: total cost=8; visible firings=7
+Found 330/1000: cost=8; visible firings=7
+Saved result 330: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 331/1000: total cost=8; visible firings=7
+Found 331/1000: cost=8; visible firings=7
+Saved result 331: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 332/1000: total cost=8; visible firings=7
+Found 332/1000: cost=8; visible firings=7
+Saved result 332: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 333/1000: total cost=8; visible firings=7
+Found 333/1000: cost=8; visible firings=7
+Saved result 333: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 334/1000: total cost=8; visible firings=7
+Found 334/1000: cost=8; visible firings=7
+Saved result 334: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 335/1000: total cost=8; visible firings=7
+Found 335/1000: cost=8; visible firings=7
+Saved result 335: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 336/1000: total cost=8; visible firings=7
+Found 336/1000: cost=8; visible firings=7
+Saved result 336: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 337/1000: total cost=8; visible firings=7
+Found 337/1000: cost=8; visible firings=7
+Saved result 337: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 338/1000: total cost=8; visible firings=7
+Found 338/1000: cost=8; visible firings=7
+Saved result 338: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 339/1000: total cost=8; visible firings=7
+Found 339/1000: cost=8; visible firings=7
+Saved result 339: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 340/1000: total cost=8; visible firings=7
+Found 340/1000: cost=8; visible firings=7
+Saved result 340: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 341/1000: total cost=8; visible firings=7
+Found 341/1000: cost=8; visible firings=7
+Saved result 341: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 342/1000: total cost=8; visible firings=7
+Found 342/1000: cost=8; visible firings=7
+Saved result 342: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 343/1000: total cost=8; visible firings=7
+Found 343/1000: cost=8; visible firings=7
+Saved result 343: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 344/1000: total cost=8; visible firings=7
+Found 344/1000: cost=8; visible firings=7
+Saved result 344: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 345/1000: total cost=8; visible firings=7
+Found 345/1000: cost=8; visible firings=7
+Saved result 345: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 346/1000: total cost=8; visible firings=7
+Found 346/1000: cost=8; visible firings=7
+Saved result 346: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 347/1000: total cost=8; visible firings=7
+Found 347/1000: cost=8; visible firings=7
+Saved result 347: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 348/1000: total cost=8; visible firings=7
+Found 348/1000: cost=8; visible firings=7
+Saved result 348: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 349/1000: total cost=8; visible firings=7
+Found 349/1000: cost=8; visible firings=7
+Saved result 349: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 350/1000: total cost=8; visible firings=7
+Found 350/1000: cost=8; visible firings=7
+Saved result 350: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 351/1000: total cost=8; visible firings=7
+Found 351/1000: cost=8; visible firings=7
+Saved result 351: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 352/1000: total cost=8; visible firings=7
+Found 352/1000: cost=8; visible firings=7
+Saved result 352: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 353/1000: total cost=8; visible firings=7
+Found 353/1000: cost=8; visible firings=7
+Saved result 353: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 354/1000: total cost=8; visible firings=7
+Found 354/1000: cost=8; visible firings=7
+Saved result 354: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 355/1000: total cost=8; visible firings=7
+Found 355/1000: cost=8; visible firings=7
+Saved result 355: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 356/1000: total cost=8; visible firings=7
+Found 356/1000: cost=8; visible firings=7
+Saved result 356: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 357/1000: total cost=8; visible firings=7
+Found 357/1000: cost=8; visible firings=7
+Saved result 357: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 358/1000: total cost=8; visible firings=7
+Found 358/1000: cost=8; visible firings=7
+Saved result 358: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 359/1000: total cost=8; visible firings=7
+Found 359/1000: cost=8; visible firings=7
+Saved result 359: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 360/1000: total cost=8; visible firings=7
+Found 360/1000: cost=8; visible firings=7
+Saved result 360: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 361/1000: total cost=8; visible firings=7
+Found 361/1000: cost=8; visible firings=7
+Saved result 361: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 362/1000: total cost=8; visible firings=7
+Found 362/1000: cost=8; visible firings=7
+Saved result 362: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 363/1000: total cost=8; visible firings=7
+Found 363/1000: cost=8; visible firings=7
+Saved result 363: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 364/1000: total cost=8; visible firings=7
+Found 364/1000: cost=8; visible firings=7
+Saved result 364: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 365/1000: total cost=8; visible firings=7
+Found 365/1000: cost=8; visible firings=7
+Saved result 365: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 366/1000: total cost=8; visible firings=7
+Found 366/1000: cost=8; visible firings=7
+Saved result 366: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 367/1000: total cost=8; visible firings=7
+Found 367/1000: cost=8; visible firings=7
+Saved result 367: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 368/1000: total cost=8; visible firings=7
+Found 368/1000: cost=8; visible firings=7
+Saved result 368: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 369/1000: total cost=8; visible firings=7
+Found 369/1000: cost=8; visible firings=7
+Saved result 369: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 370/1000: total cost=8; visible firings=7
+Found 370/1000: cost=8; visible firings=7
+Saved result 370: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 371/1000: total cost=8; visible firings=7
+Found 371/1000: cost=8; visible firings=7
+Saved result 371: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 372/1000: total cost=8; visible firings=7
+Found 372/1000: cost=8; visible firings=7
+Saved result 372: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 373/1000: total cost=8; visible firings=7
+Found 373/1000: cost=8; visible firings=7
+Saved result 373: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 374/1000: total cost=8; visible firings=7
+Found 374/1000: cost=8; visible firings=7
+Saved result 374: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 375/1000: total cost=8; visible firings=7
+Found 375/1000: cost=8; visible firings=7
+Saved result 375: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 376/1000: total cost=8; visible firings=7
+Found 376/1000: cost=8; visible firings=7
+Saved result 376: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 377/1000: total cost=8; visible firings=7
+Found 377/1000: cost=8; visible firings=7
+Saved result 377: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 378/1000: total cost=8; visible firings=7
+Found 378/1000: cost=8; visible firings=7
+Saved result 378: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 379/1000: total cost=8; visible firings=7
+Found 379/1000: cost=8; visible firings=7
+Saved result 379: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 380/1000: total cost=8; visible firings=7
+Found 380/1000: cost=8; visible firings=7
+Saved result 380: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 381/1000: total cost=8; visible firings=7
+Found 381/1000: cost=8; visible firings=7
+Saved result 381: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 382/1000: total cost=8; visible firings=7
+Found 382/1000: cost=8; visible firings=7
+  Replaying candidate 382: visited=1; queued=1; contexts=4,597
+Saved result 382: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 383/1000: total cost=8; visible firings=7
+Found 383/1000: cost=8; visible firings=7
+Saved result 383: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 384/1000: total cost=8; visible firings=7
+Found 384/1000: cost=8; visible firings=7
+Saved result 384: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 385/1000: total cost=8; visible firings=7
+Found 385/1000: cost=8; visible firings=7
+Saved result 385: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 386/1000: total cost=8; visible firings=7
+Found 386/1000: cost=8; visible firings=7
+Saved result 386: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 387/1000: total cost=8; visible firings=7
+Found 387/1000: cost=8; visible firings=7
+Saved result 387: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 388/1000: total cost=8; visible firings=7
+Found 388/1000: cost=8; visible firings=7
+Saved result 388: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 389/1000: total cost=8; visible firings=7
+Found 389/1000: cost=8; visible firings=7
+Saved result 389: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 390/1000: total cost=8; visible firings=7
+Found 390/1000: cost=8; visible firings=7
+Saved result 390: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 391/1000: total cost=8; visible firings=7
+Found 391/1000: cost=8; visible firings=7
+Saved result 391: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 392/1000: total cost=8; visible firings=7
+Found 392/1000: cost=8; visible firings=7
+Saved result 392: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 393/1000: total cost=8; visible firings=7
+Found 393/1000: cost=8; visible firings=7
+Saved result 393: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 394/1000: total cost=8; visible firings=7
+Found 394/1000: cost=8; visible firings=7
+Saved result 394: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 395/1000: total cost=8; visible firings=7
+Found 395/1000: cost=8; visible firings=7
+Saved result 395: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 396/1000: total cost=8; visible firings=7
+Found 396/1000: cost=8; visible firings=7
+Saved result 396: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 397/1000: total cost=8; visible firings=7
+Found 397/1000: cost=8; visible firings=7
+Saved result 397: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 398/1000: total cost=8; visible firings=7
+Found 398/1000: cost=8; visible firings=7
+Saved result 398: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 399/1000: total cost=8; visible firings=7
+Found 399/1000: cost=8; visible firings=7
+Saved result 399: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 400/1000: total cost=8; visible firings=7
+Found 400/1000: cost=8; visible firings=7
+Saved result 400: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 401/1000: total cost=8; visible firings=7
+Found 401/1000: cost=8; visible firings=7
+Saved result 401: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 402/1000: total cost=8; visible firings=7
+Found 402/1000: cost=8; visible firings=7
+Saved result 402: 4 colored variants; HTML=True; JSON=True
+  Stage 3/3: Expanded=85,471; queued=301,869; contexts=19,333; pairs=1,421,040; storage=memory; pruned=526,872; peak_ram=2,768MB
+Stage 3/3 found 403/1000: total cost=8; visible firings=7
+Found 403/1000: cost=8; visible firings=7
+Saved result 403: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 404/1000: total cost=8; visible firings=7
+Found 404/1000: cost=8; visible firings=7
+Saved result 404: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 405/1000: total cost=8; visible firings=7
+Found 405/1000: cost=8; visible firings=7
+Saved result 405: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 406/1000: total cost=8; visible firings=7
+Found 406/1000: cost=8; visible firings=7
+Saved result 406: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 407/1000: total cost=8; visible firings=7
+Found 407/1000: cost=8; visible firings=7
+Saved result 407: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 408/1000: total cost=8; visible firings=7
+Found 408/1000: cost=8; visible firings=7
+Saved result 408: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 409/1000: total cost=8; visible firings=7
+Found 409/1000: cost=8; visible firings=7
+Saved result 409: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 410/1000: total cost=8; visible firings=7
+Found 410/1000: cost=8; visible firings=7
+Saved result 410: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 411/1000: total cost=8; visible firings=7
+Found 411/1000: cost=8; visible firings=7
+Saved result 411: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 412/1000: total cost=8; visible firings=7
+Found 412/1000: cost=8; visible firings=7
+Saved result 412: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 413/1000: total cost=8; visible firings=7
+Found 413/1000: cost=8; visible firings=7
+Saved result 413: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 414/1000: total cost=8; visible firings=7
+Found 414/1000: cost=8; visible firings=7
+Saved result 414: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 415/1000: total cost=8; visible firings=7
+Found 415/1000: cost=8; visible firings=7
+Saved result 415: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 416/1000: total cost=8; visible firings=7
+Found 416/1000: cost=8; visible firings=7
+Saved result 416: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 417/1000: total cost=8; visible firings=7
+Found 417/1000: cost=8; visible firings=7
+Saved result 417: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 418/1000: total cost=8; visible firings=7
+Found 418/1000: cost=8; visible firings=7
+Saved result 418: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 419/1000: total cost=8; visible firings=7
+Found 419/1000: cost=8; visible firings=7
+Saved result 419: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 420/1000: total cost=8; visible firings=7
+Found 420/1000: cost=8; visible firings=7
+Saved result 420: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 421/1000: total cost=8; visible firings=7
+Found 421/1000: cost=8; visible firings=7
+Saved result 421: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 422/1000: total cost=8; visible firings=7
+Found 422/1000: cost=8; visible firings=7
+Saved result 422: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 423/1000: total cost=8; visible firings=7
+Found 423/1000: cost=8; visible firings=7
+Saved result 423: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 424/1000: total cost=8; visible firings=7
+Found 424/1000: cost=8; visible firings=7
+Saved result 424: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 425/1000: total cost=8; visible firings=7
+Found 425/1000: cost=8; visible firings=7
+Saved result 425: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 426/1000: total cost=8; visible firings=7
+Found 426/1000: cost=8; visible firings=7
+Saved result 426: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 427/1000: total cost=8; visible firings=7
+Found 427/1000: cost=8; visible firings=7
+Saved result 427: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 428/1000: total cost=8; visible firings=7
+Found 428/1000: cost=8; visible firings=7
+Saved result 428: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 429/1000: total cost=8; visible firings=7
+Found 429/1000: cost=8; visible firings=7
+Saved result 429: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 430/1000: total cost=8; visible firings=7
+Found 430/1000: cost=8; visible firings=7
+Saved result 430: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 431/1000: total cost=8; visible firings=7
+Found 431/1000: cost=8; visible firings=7
+Saved result 431: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 432/1000: total cost=8; visible firings=7
+Found 432/1000: cost=8; visible firings=7
+Saved result 432: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 433/1000: total cost=8; visible firings=7
+Found 433/1000: cost=8; visible firings=7
+Saved result 433: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 434/1000: total cost=8; visible firings=7
+Found 434/1000: cost=8; visible firings=7
+Saved result 434: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 435/1000: total cost=8; visible firings=7
+Found 435/1000: cost=8; visible firings=7
+Saved result 435: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 436/1000: total cost=8; visible firings=7
+Found 436/1000: cost=8; visible firings=7
+Saved result 436: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 437/1000: total cost=8; visible firings=7
+Found 437/1000: cost=8; visible firings=7
+Saved result 437: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 438/1000: total cost=8; visible firings=7
+Found 438/1000: cost=8; visible firings=7
+Saved result 438: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 439/1000: total cost=8; visible firings=7
+Found 439/1000: cost=8; visible firings=7
+Saved result 439: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 440/1000: total cost=8; visible firings=7
+Found 440/1000: cost=8; visible firings=7
+Saved result 440: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 441/1000: total cost=8; visible firings=7
+Found 441/1000: cost=8; visible firings=7
+Saved result 441: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 442/1000: total cost=8; visible firings=7
+Found 442/1000: cost=8; visible firings=7
+Saved result 442: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 443/1000: total cost=8; visible firings=7
+Found 443/1000: cost=8; visible firings=7
+Saved result 443: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 444/1000: total cost=8; visible firings=7
+Found 444/1000: cost=8; visible firings=7
+Saved result 444: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 445/1000: total cost=8; visible firings=7
+Found 445/1000: cost=8; visible firings=7
+Saved result 445: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 446/1000: total cost=8; visible firings=7
+Found 446/1000: cost=8; visible firings=7
+Saved result 446: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 447/1000: total cost=8; visible firings=7
+Found 447/1000: cost=8; visible firings=7
+Saved result 447: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 448/1000: total cost=8; visible firings=7
+Found 448/1000: cost=8; visible firings=7
+Saved result 448: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 449/1000: total cost=8; visible firings=7
+Found 449/1000: cost=8; visible firings=7
+Saved result 449: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 450/1000: total cost=8; visible firings=7
+Found 450/1000: cost=8; visible firings=7
+Saved result 450: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 451/1000: total cost=8; visible firings=7
+Found 451/1000: cost=8; visible firings=7
+Saved result 451: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 452/1000: total cost=8; visible firings=7
+Found 452/1000: cost=8; visible firings=7
+Saved result 452: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 453/1000: total cost=8; visible firings=7
+Found 453/1000: cost=8; visible firings=7
+Saved result 453: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 454/1000: total cost=8; visible firings=7
+Found 454/1000: cost=8; visible firings=7
+Saved result 454: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 455/1000: total cost=8; visible firings=7
+Found 455/1000: cost=8; visible firings=7
+Saved result 455: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 456/1000: total cost=8; visible firings=7
+Found 456/1000: cost=8; visible firings=7
+Saved result 456: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 457/1000: total cost=8; visible firings=7
+Found 457/1000: cost=8; visible firings=7
+Saved result 457: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 458/1000: total cost=8; visible firings=7
+Found 458/1000: cost=8; visible firings=7
+Saved result 458: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 459/1000: total cost=8; visible firings=7
+Found 459/1000: cost=8; visible firings=7
+Saved result 459: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 460/1000: total cost=8; visible firings=7
+Found 460/1000: cost=8; visible firings=7
+Saved result 460: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 461/1000: total cost=8; visible firings=7
+Found 461/1000: cost=8; visible firings=7
+Saved result 461: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 462/1000: total cost=8; visible firings=7
+Found 462/1000: cost=8; visible firings=7
+Saved result 462: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 463/1000: total cost=8; visible firings=7
+Found 463/1000: cost=8; visible firings=7
+Saved result 463: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 464/1000: total cost=8; visible firings=7
+Found 464/1000: cost=8; visible firings=7
+Saved result 464: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 465/1000: total cost=8; visible firings=7
+Found 465/1000: cost=8; visible firings=7
+  Replaying candidate 465: visited=1; queued=1; contexts=5,277
+Saved result 465: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 466/1000: total cost=8; visible firings=7
+Found 466/1000: cost=8; visible firings=7
+Saved result 466: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 467/1000: total cost=8; visible firings=7
+Found 467/1000: cost=8; visible firings=7
+Saved result 467: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 468/1000: total cost=8; visible firings=7
+Found 468/1000: cost=8; visible firings=7
+Saved result 468: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 469/1000: total cost=8; visible firings=7
+Found 469/1000: cost=8; visible firings=7
+Saved result 469: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 470/1000: total cost=8; visible firings=7
+Found 470/1000: cost=8; visible firings=7
+Saved result 470: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 471/1000: total cost=8; visible firings=7
+Found 471/1000: cost=8; visible firings=7
+Saved result 471: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 472/1000: total cost=8; visible firings=7
+Found 472/1000: cost=8; visible firings=7
+Saved result 472: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 473/1000: total cost=8; visible firings=7
+Found 473/1000: cost=8; visible firings=7
+Saved result 473: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 474/1000: total cost=8; visible firings=7
+Found 474/1000: cost=8; visible firings=7
+Saved result 474: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 475/1000: total cost=8; visible firings=7
+Found 475/1000: cost=8; visible firings=7
+Saved result 475: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 476/1000: total cost=8; visible firings=7
+Found 476/1000: cost=8; visible firings=7
+Saved result 476: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 477/1000: total cost=8; visible firings=7
+Found 477/1000: cost=8; visible firings=7
+Saved result 477: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 478/1000: total cost=8; visible firings=7
+Found 478/1000: cost=8; visible firings=7
+Saved result 478: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 479/1000: total cost=8; visible firings=7
+Found 479/1000: cost=8; visible firings=7
+Saved result 479: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 480/1000: total cost=8; visible firings=7
+Found 480/1000: cost=8; visible firings=7
+Saved result 480: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 481/1000: total cost=8; visible firings=7
+Found 481/1000: cost=8; visible firings=7
+Saved result 481: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 482/1000: total cost=8; visible firings=7
+Found 482/1000: cost=8; visible firings=7
+Saved result 482: 4 colored variants; HTML=True; JSON=True
+  Stage 3/3: Expanded=86,471; queued=298,099; contexts=19,333; pairs=1,446,160; storage=memory; pruned=637,272; peak_ram=2,768MB
+Stage 3/3 found 483/1000: total cost=8; visible firings=7
+Found 483/1000: cost=8; visible firings=7
+Saved result 483: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 484/1000: total cost=8; visible firings=7
+Found 484/1000: cost=8; visible firings=7
+Saved result 484: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 485/1000: total cost=8; visible firings=7
+Found 485/1000: cost=8; visible firings=7
+Saved result 485: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 486/1000: total cost=8; visible firings=7
+Found 486/1000: cost=8; visible firings=7
+Saved result 486: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 487/1000: total cost=8; visible firings=7
+Found 487/1000: cost=8; visible firings=7
+Saved result 487: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 488/1000: total cost=8; visible firings=7
+Found 488/1000: cost=8; visible firings=7
+Saved result 488: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 489/1000: total cost=8; visible firings=7
+Found 489/1000: cost=8; visible firings=7
+Saved result 489: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 490/1000: total cost=8; visible firings=7
+Found 490/1000: cost=8; visible firings=7
+Saved result 490: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 491/1000: total cost=8; visible firings=7
+Found 491/1000: cost=8; visible firings=7
+Saved result 491: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 492/1000: total cost=8; visible firings=7
+Found 492/1000: cost=8; visible firings=7
+Saved result 492: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 493/1000: total cost=8; visible firings=7
+Found 493/1000: cost=8; visible firings=7
+Saved result 493: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 494/1000: total cost=8; visible firings=7
+Found 494/1000: cost=8; visible firings=7
+Saved result 494: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 495/1000: total cost=8; visible firings=7
+Found 495/1000: cost=8; visible firings=7
+Saved result 495: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 496/1000: total cost=8; visible firings=7
+Found 496/1000: cost=8; visible firings=7
+Saved result 496: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 497/1000: total cost=8; visible firings=7
+Found 497/1000: cost=8; visible firings=7
+Saved result 497: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 498/1000: total cost=8; visible firings=7
+Found 498/1000: cost=8; visible firings=7
+Saved result 498: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 499/1000: total cost=8; visible firings=7
+Found 499/1000: cost=8; visible firings=7
+Saved result 499: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 500/1000: total cost=8; visible firings=7
+Found 500/1000: cost=8; visible firings=7
+Saved result 500: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 501/1000: total cost=8; visible firings=7
+Found 501/1000: cost=8; visible firings=7
+Saved result 501: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 502/1000: total cost=8; visible firings=7
+Found 502/1000: cost=8; visible firings=7
+Saved result 502: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 503/1000: total cost=8; visible firings=7
+Found 503/1000: cost=8; visible firings=7
+Saved result 503: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 504/1000: total cost=8; visible firings=7
+Found 504/1000: cost=8; visible firings=7
+Saved result 504: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 505/1000: total cost=8; visible firings=7
+Found 505/1000: cost=8; visible firings=7
+Saved result 505: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 506/1000: total cost=8; visible firings=7
+Found 506/1000: cost=8; visible firings=7
+Saved result 506: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 507/1000: total cost=8; visible firings=7
+Found 507/1000: cost=8; visible firings=7
+Saved result 507: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 508/1000: total cost=8; visible firings=7
+Found 508/1000: cost=8; visible firings=7
+Saved result 508: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 509/1000: total cost=8; visible firings=7
+Found 509/1000: cost=8; visible firings=7
+Saved result 509: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 510/1000: total cost=8; visible firings=7
+Found 510/1000: cost=8; visible firings=7
+Saved result 510: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 511/1000: total cost=8; visible firings=7
+Found 511/1000: cost=8; visible firings=7
+Saved result 511: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 512/1000: total cost=8; visible firings=7
+Found 512/1000: cost=8; visible firings=7
+Saved result 512: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 513/1000: total cost=8; visible firings=7
+Found 513/1000: cost=8; visible firings=7
+Saved result 513: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 514/1000: total cost=8; visible firings=7
+Found 514/1000: cost=8; visible firings=7
+Saved result 514: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 515/1000: total cost=8; visible firings=7
+Found 515/1000: cost=8; visible firings=7
+Saved result 515: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 516/1000: total cost=8; visible firings=7
+Found 516/1000: cost=8; visible firings=7
+Saved result 516: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 517/1000: total cost=8; visible firings=7
+Found 517/1000: cost=8; visible firings=7
+Saved result 517: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 518/1000: total cost=8; visible firings=7
+Found 518/1000: cost=8; visible firings=7
+Saved result 518: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 519/1000: total cost=8; visible firings=7
+Found 519/1000: cost=8; visible firings=7
+Saved result 519: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 520/1000: total cost=8; visible firings=7
+Found 520/1000: cost=8; visible firings=7
+Saved result 520: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 521/1000: total cost=8; visible firings=8
+Found 521/1000: cost=8; visible firings=8
+Saved result 521: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 522/1000: total cost=8; visible firings=8
+Found 522/1000: cost=8; visible firings=8
+Saved result 522: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 523/1000: total cost=8; visible firings=8
+Found 523/1000: cost=8; visible firings=8
+Saved result 523: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 524/1000: total cost=8; visible firings=8
+Found 524/1000: cost=8; visible firings=8
+Saved result 524: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 525/1000: total cost=8; visible firings=8
+Found 525/1000: cost=8; visible firings=8
+Saved result 525: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 526/1000: total cost=8; visible firings=8
+Found 526/1000: cost=8; visible firings=8
+Saved result 526: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 527/1000: total cost=8; visible firings=8
+Found 527/1000: cost=8; visible firings=8
+Saved result 527: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 528/1000: total cost=8; visible firings=8
+Found 528/1000: cost=8; visible firings=8
+Saved result 528: 4 colored variants; HTML=True; JSON=True
+  Stage 2/3: Generating successors: prefix_cost=4; added_cost=4; queued=18,362; contexts=29,765; pairs=50,416; storage=memory; pruned=5,636; peak_ram=2,768MB
+  Stage 1/3: Generating successors: prefix_cost=4; added_cost=4; queued=15,453; contexts=37,457; pairs=316,281; storage=memory; pruned=263,856; peak_ram=2,768MB
+Stage 3/3 found 529/1000: total cost=9; visible firings=7
+Found 529/1000: cost=9; visible firings=7
+Saved result 529: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 530/1000: total cost=9; visible firings=7
+Found 530/1000: cost=9; visible firings=7
+  Replaying candidate 530: visited=1; queued=1; contexts=6,441
+Saved result 530: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 531/1000: total cost=9; visible firings=7
+Found 531/1000: cost=9; visible firings=7
+Saved result 531: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 532/1000: total cost=9; visible firings=7
+Found 532/1000: cost=9; visible firings=7
+Saved result 532: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 533/1000: total cost=9; visible firings=7
+Found 533/1000: cost=9; visible firings=7
+Saved result 533: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 534/1000: total cost=9; visible firings=7
+Found 534/1000: cost=9; visible firings=7
+Saved result 534: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 535/1000: total cost=9; visible firings=7
+Found 535/1000: cost=9; visible firings=7
+Saved result 535: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 536/1000: total cost=9; visible firings=7
+Found 536/1000: cost=9; visible firings=7
+Saved result 536: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 537/1000: total cost=9; visible firings=7
+Found 537/1000: cost=9; visible firings=7
+Saved result 537: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 538/1000: total cost=9; visible firings=7
+Found 538/1000: cost=9; visible firings=7
+Saved result 538: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 539/1000: total cost=9; visible firings=7
+Found 539/1000: cost=9; visible firings=7
+Saved result 539: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 540/1000: total cost=9; visible firings=7
+Found 540/1000: cost=9; visible firings=7
+Saved result 540: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 541/1000: total cost=9; visible firings=7
+Found 541/1000: cost=9; visible firings=7
+Saved result 541: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 542/1000: total cost=9; visible firings=7
+Found 542/1000: cost=9; visible firings=7
+Saved result 542: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 543/1000: total cost=9; visible firings=7
+Found 543/1000: cost=9; visible firings=7
+Saved result 543: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 544/1000: total cost=9; visible firings=7
+Found 544/1000: cost=9; visible firings=7
+Saved result 544: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 545/1000: total cost=9; visible firings=7
+Found 545/1000: cost=9; visible firings=7
+Saved result 545: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 546/1000: total cost=9; visible firings=7
+Found 546/1000: cost=9; visible firings=7
+Saved result 546: 4 colored variants; HTML=True; JSON=True
+  Stage 3/3: Expanded=87,271; queued=295,083; contexts=19,333; pairs=1,466,256; storage=memory; pruned=729,048; peak_ram=2,768MB
+Stage 3/3 found 547/1000: total cost=9; visible firings=7
+Found 547/1000: cost=9; visible firings=7
+Saved result 547: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 548/1000: total cost=9; visible firings=7
+Found 548/1000: cost=9; visible firings=7
+Saved result 548: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 549/1000: total cost=9; visible firings=7
+Found 549/1000: cost=9; visible firings=7
+Saved result 549: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 550/1000: total cost=9; visible firings=7
+Found 550/1000: cost=9; visible firings=7
+Saved result 550: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 551/1000: total cost=9; visible firings=7
+Found 551/1000: cost=9; visible firings=7
+Saved result 551: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 552/1000: total cost=9; visible firings=7
+Found 552/1000: cost=9; visible firings=7
+Saved result 552: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 553/1000: total cost=9; visible firings=7
+Found 553/1000: cost=9; visible firings=7
+Saved result 553: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 554/1000: total cost=9; visible firings=7
+Found 554/1000: cost=9; visible firings=7
+Saved result 554: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 555/1000: total cost=9; visible firings=7
+Found 555/1000: cost=9; visible firings=7
+Saved result 555: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 556/1000: total cost=9; visible firings=7
+Found 556/1000: cost=9; visible firings=7
+Saved result 556: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 557/1000: total cost=9; visible firings=7
+Found 557/1000: cost=9; visible firings=7
+Saved result 557: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 558/1000: total cost=9; visible firings=7
+Found 558/1000: cost=9; visible firings=7
+Saved result 558: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 559/1000: total cost=9; visible firings=7
+Found 559/1000: cost=9; visible firings=7
+Saved result 559: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 560/1000: total cost=9; visible firings=7
+Found 560/1000: cost=9; visible firings=7
+Saved result 560: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 561/1000: total cost=9; visible firings=7
+Found 561/1000: cost=9; visible firings=7
+Saved result 561: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 562/1000: total cost=9; visible firings=7
+Found 562/1000: cost=9; visible firings=7
+Saved result 562: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 563/1000: total cost=9; visible firings=7
+Found 563/1000: cost=9; visible firings=7
+Saved result 563: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 564/1000: total cost=9; visible firings=7
+Found 564/1000: cost=9; visible firings=7
+Saved result 564: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 565/1000: total cost=9; visible firings=7
+Found 565/1000: cost=9; visible firings=7
+Saved result 565: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 566/1000: total cost=9; visible firings=7
+Found 566/1000: cost=9; visible firings=7
+Saved result 566: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 567/1000: total cost=9; visible firings=7
+Found 567/1000: cost=9; visible firings=7
+Saved result 567: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 568/1000: total cost=9; visible firings=7
+Found 568/1000: cost=9; visible firings=7
+Saved result 568: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 569/1000: total cost=9; visible firings=7
+Found 569/1000: cost=9; visible firings=7
+Saved result 569: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 570/1000: total cost=9; visible firings=7
+Found 570/1000: cost=9; visible firings=7
+Saved result 570: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 571/1000: total cost=9; visible firings=7
+Found 571/1000: cost=9; visible firings=7
+Saved result 571: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 572/1000: total cost=9; visible firings=7
+Found 572/1000: cost=9; visible firings=7
+Saved result 572: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 573/1000: total cost=9; visible firings=7
+Found 573/1000: cost=9; visible firings=7
+Saved result 573: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 574/1000: total cost=9; visible firings=7
+Found 574/1000: cost=9; visible firings=7
+Saved result 574: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 575/1000: total cost=9; visible firings=7
+Found 575/1000: cost=9; visible firings=7
+Saved result 575: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 576/1000: total cost=9; visible firings=7
+Found 576/1000: cost=9; visible firings=7
+Saved result 576: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 577/1000: total cost=9; visible firings=7
+Found 577/1000: cost=9; visible firings=7
+Saved result 577: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 578/1000: total cost=9; visible firings=7
+Found 578/1000: cost=9; visible firings=7
+Saved result 578: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 579/1000: total cost=9; visible firings=7
+Found 579/1000: cost=9; visible firings=7
+Saved result 579: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 580/1000: total cost=9; visible firings=7
+Found 580/1000: cost=9; visible firings=7
+Saved result 580: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 581/1000: total cost=9; visible firings=7
+Found 581/1000: cost=9; visible firings=7
+Saved result 581: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 582/1000: total cost=9; visible firings=7
+Found 582/1000: cost=9; visible firings=7
+Saved result 582: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 583/1000: total cost=9; visible firings=7
+Found 583/1000: cost=9; visible firings=7
+Saved result 583: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 584/1000: total cost=9; visible firings=7
+Found 584/1000: cost=9; visible firings=7
+Saved result 584: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 585/1000: total cost=9; visible firings=7
+Found 585/1000: cost=9; visible firings=7
+Saved result 585: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 586/1000: total cost=9; visible firings=7
+Found 586/1000: cost=9; visible firings=7
+Saved result 586: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 587/1000: total cost=9; visible firings=7
+Found 587/1000: cost=9; visible firings=7
+Saved result 587: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 588/1000: total cost=9; visible firings=7
+Found 588/1000: cost=9; visible firings=7
+Saved result 588: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 589/1000: total cost=9; visible firings=7
+Found 589/1000: cost=9; visible firings=7
+Saved result 589: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 590/1000: total cost=9; visible firings=7
+Found 590/1000: cost=9; visible firings=7
+Saved result 590: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 591/1000: total cost=9; visible firings=7
+Found 591/1000: cost=9; visible firings=7
+Saved result 591: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 592/1000: total cost=9; visible firings=7
+Found 592/1000: cost=9; visible firings=7
+Saved result 592: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 593/1000: total cost=9; visible firings=7
+Found 593/1000: cost=9; visible firings=7
+Saved result 593: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 594/1000: total cost=9; visible firings=7
+Found 594/1000: cost=9; visible firings=7
+Saved result 594: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 595/1000: total cost=9; visible firings=7
+Found 595/1000: cost=9; visible firings=7
+Saved result 595: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 596/1000: total cost=9; visible firings=7
+Found 596/1000: cost=9; visible firings=7
+  Replaying candidate 596: visited=1; queued=1; contexts=7,285
+Saved result 596: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 597/1000: total cost=9; visible firings=7
+Found 597/1000: cost=9; visible firings=7
+Saved result 597: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 598/1000: total cost=9; visible firings=7
+Found 598/1000: cost=9; visible firings=7
+Saved result 598: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 599/1000: total cost=9; visible firings=7
+Found 599/1000: cost=9; visible firings=7
+Saved result 599: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 600/1000: total cost=9; visible firings=7
+Found 600/1000: cost=9; visible firings=7
+Saved result 600: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 601/1000: total cost=9; visible firings=7
+Found 601/1000: cost=9; visible firings=7
+Saved result 601: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 602/1000: total cost=9; visible firings=7
+Found 602/1000: cost=9; visible firings=7
+Saved result 602: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 603/1000: total cost=9; visible firings=7
+Found 603/1000: cost=9; visible firings=7
+Saved result 603: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 604/1000: total cost=9; visible firings=7
+Found 604/1000: cost=9; visible firings=7
+Saved result 604: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 605/1000: total cost=9; visible firings=7
+Found 605/1000: cost=9; visible firings=7
+Saved result 605: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 606/1000: total cost=9; visible firings=7
+Found 606/1000: cost=9; visible firings=7
+Saved result 606: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 607/1000: total cost=9; visible firings=7
+Found 607/1000: cost=9; visible firings=7
+Saved result 607: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 608/1000: total cost=9; visible firings=7
+Found 608/1000: cost=9; visible firings=7
+Saved result 608: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 609/1000: total cost=9; visible firings=7
+Found 609/1000: cost=9; visible firings=7
+Saved result 609: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 610/1000: total cost=9; visible firings=7
+Found 610/1000: cost=9; visible firings=7
+Saved result 610: 4 colored variants; HTML=True; JSON=True
+  Stage 3/3: Expanded=88,071; queued=292,067; contexts=19,333; pairs=1,486,352; storage=memory; pruned=826,584; peak_ram=2,768MB
+Stage 3/3 found 611/1000: total cost=9; visible firings=7
+Found 611/1000: cost=9; visible firings=7
+Saved result 611: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 612/1000: total cost=9; visible firings=7
+Found 612/1000: cost=9; visible firings=7
+Saved result 612: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 613/1000: total cost=9; visible firings=7
+Found 613/1000: cost=9; visible firings=7
+Saved result 613: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 614/1000: total cost=9; visible firings=7
+Found 614/1000: cost=9; visible firings=7
+Saved result 614: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 615/1000: total cost=9; visible firings=7
+Found 615/1000: cost=9; visible firings=7
+Saved result 615: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 616/1000: total cost=9; visible firings=7
+Found 616/1000: cost=9; visible firings=7
+Saved result 616: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 617/1000: total cost=9; visible firings=7
+Found 617/1000: cost=9; visible firings=7
+Saved result 617: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 618/1000: total cost=9; visible firings=7
+Found 618/1000: cost=9; visible firings=7
+Saved result 618: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 619/1000: total cost=9; visible firings=7
+Found 619/1000: cost=9; visible firings=7
+Saved result 619: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 620/1000: total cost=9; visible firings=7
+Found 620/1000: cost=9; visible firings=7
+Saved result 620: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 621/1000: total cost=9; visible firings=7
+Found 621/1000: cost=9; visible firings=7
+Saved result 621: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 622/1000: total cost=9; visible firings=7
+Found 622/1000: cost=9; visible firings=7
+Saved result 622: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 623/1000: total cost=9; visible firings=7
+Found 623/1000: cost=9; visible firings=7
+Saved result 623: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 624/1000: total cost=9; visible firings=7
+Found 624/1000: cost=9; visible firings=7
+Saved result 624: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 625/1000: total cost=9; visible firings=7
+Found 625/1000: cost=9; visible firings=7
+Saved result 625: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 626/1000: total cost=9; visible firings=7
+Found 626/1000: cost=9; visible firings=7
+Saved result 626: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 627/1000: total cost=9; visible firings=7
+Found 627/1000: cost=9; visible firings=7
+Saved result 627: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 628/1000: total cost=9; visible firings=7
+Found 628/1000: cost=9; visible firings=7
+Saved result 628: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 629/1000: total cost=9; visible firings=7
+Found 629/1000: cost=9; visible firings=7
+Saved result 629: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 630/1000: total cost=9; visible firings=7
+Found 630/1000: cost=9; visible firings=7
+Saved result 630: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 631/1000: total cost=9; visible firings=7
+Found 631/1000: cost=9; visible firings=7
+Saved result 631: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 632/1000: total cost=9; visible firings=7
+Found 632/1000: cost=9; visible firings=7
+Saved result 632: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 633/1000: total cost=9; visible firings=7
+Found 633/1000: cost=9; visible firings=7
+Saved result 633: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 634/1000: total cost=9; visible firings=7
+Found 634/1000: cost=9; visible firings=7
+Saved result 634: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 635/1000: total cost=9; visible firings=7
+Found 635/1000: cost=9; visible firings=7
+Saved result 635: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 636/1000: total cost=9; visible firings=7
+Found 636/1000: cost=9; visible firings=7
+Saved result 636: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 637/1000: total cost=9; visible firings=7
+Found 637/1000: cost=9; visible firings=7
+Saved result 637: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 638/1000: total cost=9; visible firings=7
+Found 638/1000: cost=9; visible firings=7
+Saved result 638: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 639/1000: total cost=9; visible firings=7
+Found 639/1000: cost=9; visible firings=7
+Saved result 639: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 640/1000: total cost=9; visible firings=7
+Found 640/1000: cost=9; visible firings=7
+Saved result 640: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 641/1000: total cost=9; visible firings=7
+Found 641/1000: cost=9; visible firings=7
+Saved result 641: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 642/1000: total cost=9; visible firings=7
+Found 642/1000: cost=9; visible firings=7
+Saved result 642: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 643/1000: total cost=9; visible firings=7
+Found 643/1000: cost=9; visible firings=7
+Saved result 643: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 644/1000: total cost=9; visible firings=7
+Found 644/1000: cost=9; visible firings=7
+Saved result 644: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 645/1000: total cost=9; visible firings=7
+Found 645/1000: cost=9; visible firings=7
+Saved result 645: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 646/1000: total cost=9; visible firings=7
+Found 646/1000: cost=9; visible firings=7
+Saved result 646: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 647/1000: total cost=9; visible firings=7
+Found 647/1000: cost=9; visible firings=7
+Saved result 647: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 648/1000: total cost=9; visible firings=7
+Found 648/1000: cost=9; visible firings=7
+Saved result 648: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 649/1000: total cost=9; visible firings=7
+Found 649/1000: cost=9; visible firings=7
+Saved result 649: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 650/1000: total cost=9; visible firings=7
+Found 650/1000: cost=9; visible firings=7
+Saved result 650: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 651/1000: total cost=9; visible firings=7
+Found 651/1000: cost=9; visible firings=7
+Saved result 651: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 652/1000: total cost=9; visible firings=7
+Found 652/1000: cost=9; visible firings=7
+Saved result 652: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 653/1000: total cost=9; visible firings=7
+Found 653/1000: cost=9; visible firings=7
+Saved result 653: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 654/1000: total cost=9; visible firings=7
+Found 654/1000: cost=9; visible firings=7
+Saved result 654: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 655/1000: total cost=9; visible firings=7
+Found 655/1000: cost=9; visible firings=7
+Saved result 655: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 656/1000: total cost=9; visible firings=7
+Found 656/1000: cost=9; visible firings=7
+Saved result 656: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 657/1000: total cost=9; visible firings=7
+Found 657/1000: cost=9; visible firings=7
+  Replaying candidate 657: visited=1; queued=1; contexts=7,761
+Saved result 657: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 658/1000: total cost=9; visible firings=7
+Found 658/1000: cost=9; visible firings=7
+Saved result 658: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 659/1000: total cost=9; visible firings=7
+Found 659/1000: cost=9; visible firings=7
+Saved result 659: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 660/1000: total cost=9; visible firings=7
+Found 660/1000: cost=9; visible firings=7
+Saved result 660: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 661/1000: total cost=9; visible firings=7
+Found 661/1000: cost=9; visible firings=7
+Saved result 661: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 662/1000: total cost=9; visible firings=7
+Found 662/1000: cost=9; visible firings=7
+Saved result 662: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 663/1000: total cost=9; visible firings=7
+Found 663/1000: cost=9; visible firings=7
+Saved result 663: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 664/1000: total cost=9; visible firings=7
+Found 664/1000: cost=9; visible firings=7
+Saved result 664: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 665/1000: total cost=9; visible firings=7
+Found 665/1000: cost=9; visible firings=7
+Saved result 665: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 666/1000: total cost=9; visible firings=7
+Found 666/1000: cost=9; visible firings=7
+Saved result 666: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 667/1000: total cost=9; visible firings=7
+Found 667/1000: cost=9; visible firings=7
+Saved result 667: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 668/1000: total cost=9; visible firings=7
+Found 668/1000: cost=9; visible firings=7
+Saved result 668: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 669/1000: total cost=9; visible firings=7
+Found 669/1000: cost=9; visible firings=7
+Saved result 669: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 670/1000: total cost=9; visible firings=7
+Found 670/1000: cost=9; visible firings=7
+Saved result 670: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 671/1000: total cost=9; visible firings=7
+Found 671/1000: cost=9; visible firings=7
+Saved result 671: 4 colored variants; HTML=True; JSON=True
+  Stage 3/3: Expanded=88,783; queued=289,467; contexts=19,333; pairs=1,504,060; storage=memory; pruned=911,976; peak_ram=2,768MB
+Stage 3/3 found 672/1000: total cost=9; visible firings=7
+Found 672/1000: cost=9; visible firings=7
+Saved result 672: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 673/1000: total cost=9; visible firings=7
+Found 673/1000: cost=9; visible firings=7
+Saved result 673: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 674/1000: total cost=9; visible firings=7
+Found 674/1000: cost=9; visible firings=7
+Saved result 674: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 675/1000: total cost=9; visible firings=7
+Found 675/1000: cost=9; visible firings=7
+Saved result 675: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 676/1000: total cost=9; visible firings=7
+Found 676/1000: cost=9; visible firings=7
+Saved result 676: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 677/1000: total cost=9; visible firings=7
+Found 677/1000: cost=9; visible firings=7
+Saved result 677: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 678/1000: total cost=9; visible firings=7
+Found 678/1000: cost=9; visible firings=7
+Saved result 678: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 679/1000: total cost=9; visible firings=7
+Found 679/1000: cost=9; visible firings=7
+Saved result 679: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 680/1000: total cost=9; visible firings=7
+Found 680/1000: cost=9; visible firings=7
+Saved result 680: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 681/1000: total cost=9; visible firings=7
+Found 681/1000: cost=9; visible firings=7
+Saved result 681: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 682/1000: total cost=9; visible firings=7
+Found 682/1000: cost=9; visible firings=7
+Saved result 682: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 683/1000: total cost=9; visible firings=7
+Found 683/1000: cost=9; visible firings=7
+Saved result 683: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 684/1000: total cost=9; visible firings=7
+Found 684/1000: cost=9; visible firings=7
+Saved result 684: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 685/1000: total cost=9; visible firings=7
+Found 685/1000: cost=9; visible firings=7
+Saved result 685: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 686/1000: total cost=9; visible firings=7
+Found 686/1000: cost=9; visible firings=7
+Saved result 686: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 687/1000: total cost=9; visible firings=7
+Found 687/1000: cost=9; visible firings=7
+Saved result 687: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 688/1000: total cost=9; visible firings=7
+Found 688/1000: cost=9; visible firings=7
+Saved result 688: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 689/1000: total cost=9; visible firings=7
+Found 689/1000: cost=9; visible firings=7
+Saved result 689: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 690/1000: total cost=9; visible firings=7
+Found 690/1000: cost=9; visible firings=7
+Saved result 690: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 691/1000: total cost=9; visible firings=7
+Found 691/1000: cost=9; visible firings=7
+Saved result 691: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 692/1000: total cost=9; visible firings=7
+Found 692/1000: cost=9; visible firings=7
+Saved result 692: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 693/1000: total cost=9; visible firings=7
+Found 693/1000: cost=9; visible firings=7
+Saved result 693: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 694/1000: total cost=9; visible firings=7
+Found 694/1000: cost=9; visible firings=7
+Saved result 694: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 695/1000: total cost=9; visible firings=7
+Found 695/1000: cost=9; visible firings=7
+Saved result 695: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 696/1000: total cost=9; visible firings=7
+Found 696/1000: cost=9; visible firings=7
+Saved result 696: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 697/1000: total cost=9; visible firings=7
+Found 697/1000: cost=9; visible firings=7
+Saved result 697: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 698/1000: total cost=9; visible firings=7
+Found 698/1000: cost=9; visible firings=7
+Saved result 698: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 699/1000: total cost=9; visible firings=7
+Found 699/1000: cost=9; visible firings=7
+Saved result 699: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 700/1000: total cost=9; visible firings=7
+Found 700/1000: cost=9; visible firings=7
+Saved result 700: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 701/1000: total cost=9; visible firings=7
+Found 701/1000: cost=9; visible firings=7
+Saved result 701: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 702/1000: total cost=9; visible firings=7
+Found 702/1000: cost=9; visible firings=7
+Saved result 702: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 703/1000: total cost=9; visible firings=7
+Found 703/1000: cost=9; visible firings=7
+Saved result 703: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 704/1000: total cost=9; visible firings=7
+Found 704/1000: cost=9; visible firings=7
+Saved result 704: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 705/1000: total cost=9; visible firings=7
+Found 705/1000: cost=9; visible firings=7
+Saved result 705: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 706/1000: total cost=9; visible firings=7
+Found 706/1000: cost=9; visible firings=7
+Saved result 706: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 707/1000: total cost=9; visible firings=7
+Found 707/1000: cost=9; visible firings=7
+Saved result 707: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 708/1000: total cost=9; visible firings=7
+Found 708/1000: cost=9; visible firings=7
+Saved result 708: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 709/1000: total cost=9; visible firings=7
+Found 709/1000: cost=9; visible firings=7
+Saved result 709: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 710/1000: total cost=9; visible firings=7
+Found 710/1000: cost=9; visible firings=7
+Saved result 710: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 711/1000: total cost=9; visible firings=7
+Found 711/1000: cost=9; visible firings=7
+Saved result 711: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 712/1000: total cost=9; visible firings=7
+Found 712/1000: cost=9; visible firings=7
+Saved result 712: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 713/1000: total cost=9; visible firings=7
+Found 713/1000: cost=9; visible firings=7
+Saved result 713: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 714/1000: total cost=9; visible firings=7
+Found 714/1000: cost=9; visible firings=7
+  Replaying candidate 714: visited=1; queued=1; contexts=8,305
+Saved result 714: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 715/1000: total cost=9; visible firings=7
+Found 715/1000: cost=9; visible firings=7
+Saved result 715: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 716/1000: total cost=9; visible firings=7
+Found 716/1000: cost=9; visible firings=7
+Saved result 716: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 717/1000: total cost=9; visible firings=7
+Found 717/1000: cost=9; visible firings=7
+Saved result 717: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 718/1000: total cost=9; visible firings=7
+Found 718/1000: cost=9; visible firings=7
+Saved result 718: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 719/1000: total cost=9; visible firings=7
+Found 719/1000: cost=9; visible firings=7
+Saved result 719: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 720/1000: total cost=9; visible firings=7
+Found 720/1000: cost=9; visible firings=7
+Saved result 720: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 721/1000: total cost=9; visible firings=7
+Found 721/1000: cost=9; visible firings=7
+Saved result 721: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 722/1000: total cost=9; visible firings=7
+Found 722/1000: cost=9; visible firings=7
+Saved result 722: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 723/1000: total cost=9; visible firings=7
+Found 723/1000: cost=9; visible firings=7
+Saved result 723: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 724/1000: total cost=9; visible firings=7
+Found 724/1000: cost=9; visible firings=7
+Saved result 724: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 725/1000: total cost=9; visible firings=7
+Found 725/1000: cost=9; visible firings=7
+Saved result 725: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 726/1000: total cost=9; visible firings=7
+Found 726/1000: cost=9; visible firings=7
+Saved result 726: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 727/1000: total cost=9; visible firings=7
+Found 727/1000: cost=9; visible firings=7
+Saved result 727: 4 colored variants; HTML=True; JSON=True
+  Stage 3/3: Expanded=89,483; queued=286,828; contexts=19,333; pairs=1,521,644; storage=memory; pruned=997,320; peak_ram=2,768MB
+Stage 3/3 found 728/1000: total cost=9; visible firings=7
+Found 728/1000: cost=9; visible firings=7
+Saved result 728: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 729/1000: total cost=9; visible firings=7
+Found 729/1000: cost=9; visible firings=7
+Saved result 729: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 730/1000: total cost=9; visible firings=7
+Found 730/1000: cost=9; visible firings=7
+Saved result 730: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 731/1000: total cost=9; visible firings=7
+Found 731/1000: cost=9; visible firings=7
+Saved result 731: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 732/1000: total cost=9; visible firings=7
+Found 732/1000: cost=9; visible firings=7
+Saved result 732: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 733/1000: total cost=9; visible firings=7
+Found 733/1000: cost=9; visible firings=7
+Saved result 733: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 734/1000: total cost=9; visible firings=7
+Found 734/1000: cost=9; visible firings=7
+Saved result 734: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 735/1000: total cost=9; visible firings=7
+Found 735/1000: cost=9; visible firings=7
+Saved result 735: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 736/1000: total cost=9; visible firings=7
+Found 736/1000: cost=9; visible firings=7
+Saved result 736: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 737/1000: total cost=9; visible firings=7
+Found 737/1000: cost=9; visible firings=7
+Saved result 737: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 738/1000: total cost=9; visible firings=7
+Found 738/1000: cost=9; visible firings=7
+Saved result 738: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 739/1000: total cost=9; visible firings=7
+Found 739/1000: cost=9; visible firings=7
+Saved result 739: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 740/1000: total cost=9; visible firings=7
+Found 740/1000: cost=9; visible firings=7
+Saved result 740: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 741/1000: total cost=9; visible firings=7
+Found 741/1000: cost=9; visible firings=7
+Saved result 741: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 742/1000: total cost=9; visible firings=7
+Found 742/1000: cost=9; visible firings=7
+Saved result 742: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 743/1000: total cost=9; visible firings=7
+Found 743/1000: cost=9; visible firings=7
+Saved result 743: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 744/1000: total cost=9; visible firings=7
+Found 744/1000: cost=9; visible firings=7
+Saved result 744: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 745/1000: total cost=9; visible firings=7
+Found 745/1000: cost=9; visible firings=7
+Saved result 745: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 746/1000: total cost=9; visible firings=7
+Found 746/1000: cost=9; visible firings=7
+Saved result 746: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 747/1000: total cost=9; visible firings=7
+Found 747/1000: cost=9; visible firings=7
+Saved result 747: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 748/1000: total cost=9; visible firings=7
+Found 748/1000: cost=9; visible firings=7
+Saved result 748: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 749/1000: total cost=9; visible firings=7
+Found 749/1000: cost=9; visible firings=7
+Saved result 749: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 750/1000: total cost=9; visible firings=7
+Found 750/1000: cost=9; visible firings=7
+Saved result 750: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 751/1000: total cost=9; visible firings=7
+Found 751/1000: cost=9; visible firings=7
+Saved result 751: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 752/1000: total cost=9; visible firings=7
+Found 752/1000: cost=9; visible firings=7
+Saved result 752: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 753/1000: total cost=9; visible firings=7
+Found 753/1000: cost=9; visible firings=7
+Saved result 753: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 754/1000: total cost=9; visible firings=7
+Found 754/1000: cost=9; visible firings=7
+Saved result 754: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 755/1000: total cost=9; visible firings=7
+Found 755/1000: cost=9; visible firings=7
+Saved result 755: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 756/1000: total cost=9; visible firings=7
+Found 756/1000: cost=9; visible firings=7
+Saved result 756: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 757/1000: total cost=9; visible firings=7
+Found 757/1000: cost=9; visible firings=7
+Saved result 757: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 758/1000: total cost=9; visible firings=7
+Found 758/1000: cost=9; visible firings=7
+Saved result 758: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 759/1000: total cost=9; visible firings=7
+Found 759/1000: cost=9; visible firings=7
+Saved result 759: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 760/1000: total cost=9; visible firings=7
+Found 760/1000: cost=9; visible firings=7
+Saved result 760: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 761/1000: total cost=9; visible firings=7
+Found 761/1000: cost=9; visible firings=7
+Saved result 761: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 762/1000: total cost=9; visible firings=7
+Found 762/1000: cost=9; visible firings=7
+Saved result 762: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 763/1000: total cost=9; visible firings=7
+Found 763/1000: cost=9; visible firings=7
+Saved result 763: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 764/1000: total cost=9; visible firings=7
+Found 764/1000: cost=9; visible firings=7
+Saved result 764: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 765/1000: total cost=9; visible firings=7
+Found 765/1000: cost=9; visible firings=7
+Saved result 765: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 766/1000: total cost=9; visible firings=7
+Found 766/1000: cost=9; visible firings=7
+Saved result 766: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 767/1000: total cost=9; visible firings=7
+Found 767/1000: cost=9; visible firings=7
+Saved result 767: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 768/1000: total cost=9; visible firings=7
+Found 768/1000: cost=9; visible firings=7
+Saved result 768: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 769/1000: total cost=9; visible firings=7
+Found 769/1000: cost=9; visible firings=7
+  Replaying candidate 769: visited=1; queued=1; contexts=8,713
+Saved result 769: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 770/1000: total cost=9; visible firings=7
+Found 770/1000: cost=9; visible firings=7
+Saved result 770: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 771/1000: total cost=9; visible firings=7
+Found 771/1000: cost=9; visible firings=7
+Saved result 771: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 772/1000: total cost=9; visible firings=7
+Found 772/1000: cost=9; visible firings=7
+Saved result 772: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 773/1000: total cost=9; visible firings=7
+Found 773/1000: cost=9; visible firings=7
+Saved result 773: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 774/1000: total cost=9; visible firings=7
+Found 774/1000: cost=9; visible firings=7
+Saved result 774: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 775/1000: total cost=9; visible firings=7
+Found 775/1000: cost=9; visible firings=7
+Saved result 775: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 776/1000: total cost=9; visible firings=7
+Found 776/1000: cost=9; visible firings=7
+Saved result 776: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 777/1000: total cost=9; visible firings=7
+Found 777/1000: cost=9; visible firings=7
+Saved result 777: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 778/1000: total cost=9; visible firings=7
+Found 778/1000: cost=9; visible firings=7
+Saved result 778: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 779/1000: total cost=9; visible firings=7
+Found 779/1000: cost=9; visible firings=7
+Saved result 779: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 780/1000: total cost=9; visible firings=7
+Found 780/1000: cost=9; visible firings=7
+Saved result 780: 4 colored variants; HTML=True; JSON=True
+  Stage 3/3: Expanded=90,174; queued=284,160; contexts=19,333; pairs=1,539,136; storage=memory; pruned=1,082,616; peak_ram=2,768MB
+Stage 3/3 found 781/1000: total cost=9; visible firings=7
+Found 781/1000: cost=9; visible firings=7
+Saved result 781: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 782/1000: total cost=9; visible firings=7
+Found 782/1000: cost=9; visible firings=7
+Saved result 782: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 783/1000: total cost=9; visible firings=7
+Found 783/1000: cost=9; visible firings=7
+Saved result 783: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 784/1000: total cost=9; visible firings=7
+Found 784/1000: cost=9; visible firings=7
+Saved result 784: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 785/1000: total cost=9; visible firings=8
+Found 785/1000: cost=9; visible firings=8
+Saved result 785: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 786/1000: total cost=9; visible firings=8
+Found 786/1000: cost=9; visible firings=8
+Saved result 786: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 787/1000: total cost=9; visible firings=8
+Found 787/1000: cost=9; visible firings=8
+Saved result 787: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 788/1000: total cost=9; visible firings=8
+Found 788/1000: cost=9; visible firings=8
+Saved result 788: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 789/1000: total cost=9; visible firings=8
+Found 789/1000: cost=9; visible firings=8
+Saved result 789: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 790/1000: total cost=9; visible firings=8
+Found 790/1000: cost=9; visible firings=8
+Saved result 790: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 791/1000: total cost=9; visible firings=8
+Found 791/1000: cost=9; visible firings=8
+Saved result 791: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 792/1000: total cost=9; visible firings=8
+Found 792/1000: cost=9; visible firings=8
+Saved result 792: 4 colored variants; HTML=True; JSON=True
+  Stage 3/3: Expanded=92,361; queued=292,088; contexts=19,333; pairs=1,784,208; storage=memory; pruned=1,311,264; peak_ram=2,834MB
+  Stage 3/3: Expanded=97,631; queued=312,827; contexts=19,333; pairs=2,309,088; storage=memory; pruned=1,780,488; peak_ram=3,066MB
+  Stage 3/3: Expanded=100,755; queued=325,316; contexts=19,333; pairs=2,603,808; storage=memory; pruned=2,041,440; peak_ram=3,287MB
+  Stage 3/3: Expanded=104,903; queued=341,795; contexts=19,333; pairs=3,070,288; storage=memory; pruned=2,456,904; peak_ram=3,624MB
+  Stage 3/3: Expanded=108,482; queued=355,921; contexts=19,333; pairs=3,450,896; storage=memory; pruned=2,798,976; peak_ram=3,793MB
+  Stage 3/3: Generating successors: prefix_cost=7; added_cost=2; queued=376,429; contexts=19,333; pairs=3,988,064; storage=memory; pruned=3,280,520; peak_ram=4,032MB
+  Stage 3/3: Expanded=117,786; queued=392,789; contexts=19,333; pairs=4,359,520; storage=memory; pruned=3,606,480; peak_ram=4,196MB
+  Stage 3/3: Generating successors: prefix_cost=7; added_cost=2; queued=402,196; contexts=31,576; pairs=4,690,904; storage=memory; pruned=3,908,760; peak_ram=4,381MB
+Stage 3/3 found 793/1000: total cost=9; visible firings=7
+Found 793/1000: cost=9; visible firings=7
+  Replaying candidate 793: visited=1; queued=1; contexts=9,337
+Saved result 793: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 794/1000: total cost=9; visible firings=7
+Found 794/1000: cost=9; visible firings=7
+Saved result 794: 4 colored variants; HTML=True; JSON=True
+  Stage 3/3: Generating successors: prefix_cost=7; added_cost=2; queued=413,713; contexts=52,259; pairs=4,716,876; storage=memory; pruned=3,908,760; peak_ram=4,453MB
+Stage 3/3 found 795/1000: total cost=9; visible firings=7
+Found 795/1000: cost=9; visible firings=7
+Saved result 795: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 796/1000: total cost=9; visible firings=7
+Found 796/1000: cost=9; visible firings=7
+Saved result 796: 4 colored variants; HTML=True; JSON=True
+  Stage 3/3: Generating successors: prefix_cost=7; added_cost=2; queued=425,219; contexts=81,108; pairs=4,733,228; storage=memory; pruned=3,908,760; peak_ram=4,501MB
+Stage 3/3 found 797/1000: total cost=9; visible firings=7
+Found 797/1000: cost=9; visible firings=7
+  Replaying candidate 797: visited=1; queued=1; contexts=9,433
+Saved result 797: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 798/1000: total cost=9; visible firings=7
+Found 798/1000: cost=9; visible firings=7
+Saved result 798: 4 colored variants; HTML=True; JSON=True
+  Stage 3/3: Generating successors: prefix_cost=7; added_cost=2; queued=436,736; contexts=95,775; pairs=4,759,200; storage=memory; pruned=3,908,760; peak_ram=4,547MB
+Stage 3/3 found 799/1000: total cost=9; visible firings=7
+Found 799/1000: cost=9; visible firings=7
+  Replaying candidate 799: visited=1; queued=1; contexts=9,497
+Saved result 799: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 800/1000: total cost=9; visible firings=7
+Found 800/1000: cost=9; visible firings=7
+Saved result 800: 4 colored variants; HTML=True; JSON=True
+  Stage 3/3: Generating successors: prefix_cost=7; added_cost=2; queued=448,624; contexts=117,263; pairs=4,787,880; storage=memory; pruned=3,919,756; peak_ram=4,604MB
+Stage 3/3 found 801/1000: total cost=9; visible firings=7
+Found 801/1000: cost=9; visible firings=7
+  Replaying candidate 801: visited=1; queued=1; contexts=9,529
+Saved result 801: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 802/1000: total cost=9; visible firings=7
+Found 802/1000: cost=9; visible firings=7
+Saved result 802: 4 colored variants; HTML=True; JSON=True
+  Stage 3/3: Generating successors: prefix_cost=7; added_cost=2; queued=460,141; contexts=136,967; pairs=4,813,852; storage=memory; pruned=3,919,756; peak_ram=4,645MB
+Stage 3/3 found 803/1000: total cost=9; visible firings=7
+Found 803/1000: cost=9; visible firings=7
+Saved result 803: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 804/1000: total cost=9; visible firings=7
+Found 804/1000: cost=9; visible firings=7
+Saved result 804: 4 colored variants; HTML=True; JSON=True
+  Stage 3/3: Generating successors: prefix_cost=7; added_cost=2; queued=471,647; contexts=164,608; pairs=4,830,204; storage=memory; pruned=3,919,756; peak_ram=4,690MB
+Stage 3/3 found 805/1000: total cost=9; visible firings=7
+Found 805/1000: cost=9; visible firings=7
+  Replaying candidate 805: visited=1; queued=1; contexts=9,625
+Saved result 805: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 806/1000: total cost=9; visible firings=7
+Found 806/1000: cost=9; visible firings=7
+Saved result 806: 4 colored variants; HTML=True; JSON=True
+  Stage 3/3: Generating successors: prefix_cost=7; added_cost=2; queued=483,164; contexts=187,218; pairs=4,856,176; storage=memory; pruned=3,919,756; peak_ram=4,751MB
+Stage 3/3 found 807/1000: total cost=9; visible firings=7
+Found 807/1000: cost=9; visible firings=7
+Saved result 807: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 808/1000: total cost=9; visible firings=7
+Found 808/1000: cost=9; visible firings=7
+Saved result 808: 4 colored variants; HTML=True; JSON=True
+  Stage 3/3: Expanded=146,343; queued=506,687; contexts=188,749; pairs=5,182,576; storage=memory; pruned=4,194,264; peak_ram=5,115MB
+  Stage 3/3: Expanded=149,368; queued=518,539; contexts=188,749; pairs=5,468,080; storage=memory; pruned=4,449,736; peak_ram=5,178MB
+  Stage 3/3: Expanded=153,886; queued=536,520; contexts=188,749; pairs=5,940,736; storage=memory; pruned=4,868,264; peak_ram=5,715MB
+  Stage 3/3: Expanded=158,535; queued=554,490; contexts=188,749; pairs=6,468,576; storage=memory; pruned=5,345,936; peak_ram=5,930MB
+  Stage 3/3: Expanded=162,213; queued=569,075; contexts=188,749; pairs=6,836,928; storage=memory; pruned=5,673,976; peak_ram=6,091MB
+  Stage 3/3: Expanded=167,371; queued=589,642; contexts=188,749; pairs=7,361,840; storage=memory; pruned=6,141,856; peak_ram=6,324MB
+  Stage 3/3: Expanded=172,303; queued=609,086; contexts=188,749; pairs=7,880,528; storage=memory; pruned=6,603,712; peak_ram=6,548MB
+Stage 3/3 found 809/1000: total cost=9; visible firings=7
+Found 809/1000: cost=9; visible firings=7
+  Replaying candidate 809: visited=1; queued=1; contexts=9,721
+Saved result 809: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 810/1000: total cost=9; visible firings=7
+Found 810/1000: cost=9; visible firings=7
+Saved result 810: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 811/1000: total cost=9; visible firings=7
+Found 811/1000: cost=9; visible firings=7
+Saved result 811: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 812/1000: total cost=9; visible firings=7
+Found 812/1000: cost=9; visible firings=7
+Saved result 812: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 813/1000: total cost=9; visible firings=7
+Found 813/1000: cost=9; visible firings=7
+Saved result 813: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 814/1000: total cost=9; visible firings=7
+Found 814/1000: cost=9; visible firings=7
+Saved result 814: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 815/1000: total cost=9; visible firings=7
+Found 815/1000: cost=9; visible firings=7
+Saved result 815: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 816/1000: total cost=9; visible firings=7
+Found 816/1000: cost=9; visible firings=7
+Saved result 816: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 817/1000: total cost=9; visible firings=7
+Found 817/1000: cost=9; visible firings=7
+Saved result 817: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 818/1000: total cost=9; visible firings=7
+Found 818/1000: cost=9; visible firings=7
+Saved result 818: 4 colored variants; HTML=True; JSON=True
+  Stage 3/3: Expanded=186,205; queued=666,090; contexts=188,749; pairs=8,150,776; storage=memory; pruned=6,750,132; peak_ram=6,727MB
+Stage 3/3 found 819/1000: total cost=9; visible firings=7
+Found 819/1000: cost=9; visible firings=7
+Saved result 819: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 820/1000: total cost=9; visible firings=7
+Found 820/1000: cost=9; visible firings=7
+Saved result 820: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 821/1000: total cost=9; visible firings=7
+Found 821/1000: cost=9; visible firings=7
+Saved result 821: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 822/1000: total cost=9; visible firings=7
+Found 822/1000: cost=9; visible firings=7
+Saved result 822: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 823/1000: total cost=9; visible firings=7
+Found 823/1000: cost=9; visible firings=7
+  Replaying candidate 823: visited=1; queued=1; contexts=9,721
+Saved result 823: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 824/1000: total cost=9; visible firings=7
+Found 824/1000: cost=9; visible firings=7
+Saved result 824: 4 colored variants; HTML=True; JSON=True
+  Stage 3/3: Expanded=198,784; queued=714,732; contexts=188,749; pairs=8,467,280; storage=memory; pruned=6,979,640; peak_ram=6,952MB
+  Stage 3/3: Expanded=201,017; queued=723,554; contexts=188,749; pairs=8,688,272; storage=memory; pruned=7,176,016; peak_ram=7,048MB
+  Stage 3/3: Expanded=206,474; queued=745,100; contexts=188,749; pairs=9,197,896; storage=memory; pruned=7,630,696; peak_ram=7,272MB
+  Stage 3/3: Expanded=211,036; queued=763,183; contexts=188,749; pairs=9,719,600; storage=memory; pruned=8,095,888; peak_ram=7,496MB
+  Stage 3/3: Generating successors: prefix_cost=7; added_cost=2; queued=780,625; contexts=188,749; pairs=10,203,808; storage=memory; pruned=8,534,640; peak_ram=8,157MB
+  Stage 3/3: Expanded=216,667; queued=785,053; contexts=188,749; pairs=10,736,832; storage=memory; pruned=9,095,272; peak_ram=8,166MB
+  Stage 3/3: Generating successors: prefix_cost=7; added_cost=2; queued=786,722; contexts=188,749; pairs=10,951,720; storage=memory; pruned=9,322,248; peak_ram=8,248MB
+Stage 3/3 found 825/1000: total cost=9; visible firings=7
+Found 825/1000: cost=9; visible firings=7
+  Replaying candidate 825: visited=1; queued=1; contexts=9,721
+Saved result 825: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 826/1000: total cost=9; visible firings=7
+Found 826/1000: cost=9; visible firings=7
+Saved result 826: 4 colored variants; HTML=True; JSON=True
+  Stage 3/3: Expanded=220,264; queued=800,129; contexts=188,749; pairs=11,324,672; storage=memory; pruned=9,672,992; peak_ram=9,308MB
+Stage 3/3 found 827/1000: total cost=9; visible firings=7
+Found 827/1000: cost=9; visible firings=7
+Saved result 827: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 828/1000: total cost=9; visible firings=7
+Found 828/1000: cost=9; visible firings=7
+Saved result 828: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 829/1000: total cost=9; visible firings=7
+Found 829/1000: cost=9; visible firings=7
+Saved result 829: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 830/1000: total cost=9; visible firings=7
+Found 830/1000: cost=9; visible firings=7
+Saved result 830: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 831/1000: total cost=9; visible firings=7
+Found 831/1000: cost=9; visible firings=7
+Saved result 831: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 832/1000: total cost=9; visible firings=7
+Found 832/1000: cost=9; visible firings=7
+Saved result 832: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 833/1000: total cost=9; visible firings=7
+Found 833/1000: cost=9; visible firings=7
+Saved result 833: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 834/1000: total cost=9; visible firings=7
+Found 834/1000: cost=9; visible firings=7
+Saved result 834: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 835/1000: total cost=9; visible firings=7
+Found 835/1000: cost=9; visible firings=7
+Saved result 835: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 836/1000: total cost=9; visible firings=7
+Found 836/1000: cost=9; visible firings=7
+Saved result 836: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 837/1000: total cost=9; visible firings=7
+Found 837/1000: cost=9; visible firings=7
+  Replaying candidate 837: visited=1; queued=1; contexts=9,721
+Saved result 837: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 838/1000: total cost=9; visible firings=7
+Found 838/1000: cost=9; visible firings=7
+Saved result 838: 4 colored variants; HTML=True; JSON=True
+  Stage 3/3: Expanded=237,341; queued=868,653; contexts=188,749; pairs=11,463,564; storage=memory; pruned=9,685,004; peak_ram=9,704MB
+Stage 3/3 found 839/1000: total cost=9; visible firings=7
+Found 839/1000: cost=9; visible firings=7
+Saved result 839: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 840/1000: total cost=9; visible firings=7
+Found 840/1000: cost=9; visible firings=7
+Saved result 840: 4 colored variants; HTML=True; JSON=True
+  Stage 3/3: Expanded=242,517; queued=888,075; contexts=188,749; pairs=11,931,824; storage=memory; pruned=10,154,360; peak_ram=9,705MB
+  Stage 3/3: Expanded=243,638; queued=892,634; contexts=188,749; pairs=12,481,848; storage=memory; pruned=10,730,208; peak_ram=9,914MB
+  Stage 3/3: Expanded=245,256; queued=898,830; contexts=188,749; pairs=13,037,752; storage=memory; pruned=11,302,648; peak_ram=10,131MB
+  Stage 3/3: Generating successors: prefix_cost=7; added_cost=2; queued=902,904; contexts=188,749; pairs=13,588,048; storage=memory; pruned=11,888,072; peak_ram=10,348MB
+  Stage 3/3: Generating successors: prefix_cost=7; added_cost=2; queued=905,031; contexts=188,749; pairs=13,756,232; storage=memory; pruned=12,059,144; peak_ram=10,414MB
+  Stage 3/3: Expanded=248,086; queued=909,326; contexts=188,749; pairs=14,292,680; storage=memory; pruned=12,624,392; peak_ram=10,624MB
+Stage 3/3 found 841/1000: total cost=9; visible firings=7
+Found 841/1000: cost=9; visible firings=7
+  Replaying candidate 841: visited=1; queued=1; contexts=9,721
+Saved result 841: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 842/1000: total cost=9; visible firings=7
+Found 842/1000: cost=9; visible firings=7
+Saved result 842: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 843/1000: total cost=9; visible firings=7
+Found 843/1000: cost=9; visible firings=7
+Saved result 843: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 844/1000: total cost=9; visible firings=7
+Found 844/1000: cost=9; visible firings=7
+Saved result 844: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 845/1000: total cost=9; visible firings=7
+Found 845/1000: cost=9; visible firings=7
+Saved result 845: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 846/1000: total cost=9; visible firings=7
+Found 846/1000: cost=9; visible firings=7
+Saved result 846: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 847/1000: total cost=9; visible firings=7
+Found 847/1000: cost=9; visible firings=7
+Saved result 847: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 848/1000: total cost=9; visible firings=7
+Found 848/1000: cost=9; visible firings=7
+Saved result 848: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 849/1000: total cost=9; visible firings=7
+Found 849/1000: cost=9; visible firings=7
+Saved result 849: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 850/1000: total cost=9; visible firings=7
+Found 850/1000: cost=9; visible firings=7
+Saved result 850: 4 colored variants; HTML=True; JSON=True
+  Stage 3/3: Expanded=261,387; queued=964,163; contexts=188,749; pairs=14,575,744; storage=memory; pruned=12,798,220; peak_ram=10,805MB
+Stage 3/3 found 851/1000: total cost=9; visible firings=7
+Found 851/1000: cost=9; visible firings=7
+Saved result 851: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 852/1000: total cost=9; visible firings=7
+Found 852/1000: cost=9; visible firings=7
+Saved result 852: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 853/1000: total cost=9; visible firings=7
+Found 853/1000: cost=9; visible firings=7
+Saved result 853: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 854/1000: total cost=9; visible firings=7
+Found 854/1000: cost=9; visible firings=7
+Saved result 854: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 855/1000: total cost=9; visible firings=7
+Found 855/1000: cost=9; visible firings=7
+  Replaying candidate 855: visited=1; queued=1; contexts=9,721
+Saved result 855: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 856/1000: total cost=9; visible firings=7
+Found 856/1000: cost=9; visible firings=7
+Saved result 856: 4 colored variants; HTML=True; JSON=True
+  Stage 3/3: Generating successors: prefix_cost=7; added_cost=2; queued=1,006,525; contexts=188,749; pairs=14,901,552; storage=memory; pruned=13,075,424; peak_ram=10,982MB
+  Stage 3/3: Generating successors: prefix_cost=7; added_cost=2; queued=1,011,003; contexts=188,749; pairs=15,436,288; storage=memory; pruned=13,637,408; peak_ram=11,187MB
+  Stage 3/3: Expanded=274,835; queued=1,015,816; contexts=188,749; pairs=15,972,384; storage=memory; pruned=14,196,992; peak_ram=11,394MB
+  Stage 3/3: Expanded=276,301; queued=1,021,597; contexts=188,749; pairs=16,519,376; storage=memory; pruned=14,761,336; peak_ram=11,608MB
+  Stage 3/3: Expanded=277,372; queued=1,025,655; contexts=188,749; pairs=17,051,672; storage=memory; pruned=15,323,920; peak_ram=11,816MB
+  Stage 3/3: Generating successors: prefix_cost=7; added_cost=2; queued=1,027,092; contexts=188,749; pairs=17,211,608; storage=memory; pruned=15,493,616; peak_ram=11,880MB
+Stage 3/3 found 857/1000: total cost=9; visible firings=7
+Found 857/1000: cost=9; visible firings=7
+  Replaying candidate 857: visited=1; queued=1; contexts=9,721
+Saved result 857: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 858/1000: total cost=9; visible firings=7
+Found 858/1000: cost=9; visible firings=7
+Saved result 858: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 859/1000: total cost=9; visible firings=7
+Found 859/1000: cost=9; visible firings=7
+Saved result 859: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 860/1000: total cost=9; visible firings=7
+Found 860/1000: cost=9; visible firings=7
+Saved result 860: 4 colored variants; HTML=True; JSON=True
+  Stage 3/3: Expanded=284,601; queued=1,054,261; contexts=188,749; pairs=17,650,020; storage=memory; pruned=15,899,440; peak_ram=12,083MB
+Stage 3/3 found 861/1000: total cost=9; visible firings=7
+Found 861/1000: cost=9; visible firings=7
+Saved result 861: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 862/1000: total cost=9; visible firings=7
+Found 862/1000: cost=9; visible firings=7
+Saved result 862: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 863/1000: total cost=9; visible firings=7
+Found 863/1000: cost=9; visible firings=7
+Saved result 863: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 864/1000: total cost=9; visible firings=7
+Found 864/1000: cost=9; visible firings=7
+Saved result 864: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 865/1000: total cost=9; visible firings=7
+Found 865/1000: cost=9; visible firings=7
+Saved result 865: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 866/1000: total cost=9; visible firings=7
+Found 866/1000: cost=9; visible firings=7
+Saved result 866: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 867/1000: total cost=9; visible firings=7
+Found 867/1000: cost=9; visible firings=7
+Saved result 867: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 868/1000: total cost=9; visible firings=7
+Found 868/1000: cost=9; visible firings=7
+Saved result 868: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 869/1000: total cost=9; visible firings=7
+Found 869/1000: cost=9; visible firings=7
+Saved result 869: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 870/1000: total cost=9; visible firings=7
+Found 870/1000: cost=9; visible firings=7
+Saved result 870: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 871/1000: total cost=9; visible firings=7
+Found 871/1000: cost=9; visible firings=7
+  Replaying candidate 871: visited=1; queued=1; contexts=9,721
+Saved result 871: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 872/1000: total cost=9; visible firings=7
+Found 872/1000: cost=9; visible firings=7
+Saved result 872: 4 colored variants; HTML=True; JSON=True
+  Stage 3/3: Expanded=302,256; queued=1,124,981; contexts=188,749; pairs=17,842,296; storage=memory; pruned=15,960,496; peak_ram=12,248MB
+  Stage 3/3: Generating successors: prefix_cost=7; added_cost=2; queued=1,128,723; contexts=188,749; pairs=18,385,304; storage=memory; pruned=16,540,392; peak_ram=12,457MB
+  Stage 3/3: Generating successors: prefix_cost=7; added_cost=2; queued=1,128,709; contexts=188,749; pairs=18,923,128; storage=memory; pruned=17,138,584; peak_ram=12,659MB
+  Stage 3/3: Generating successors: prefix_cost=7; added_cost=2; queued=1,128,605; contexts=188,749; pairs=19,458,728; storage=memory; pruned=17,733,048; peak_ram=12,860MB
+  Stage 3/3: Generating successors: prefix_cost=7; added_cost=2; queued=1,128,426; contexts=188,749; pairs=19,992,928; storage=memory; pruned=18,328,360; peak_ram=13,061MB
+  Stage 3/3: Generating successors: prefix_cost=7; added_cost=2; queued=1,128,265; contexts=188,749; pairs=20,458,648; storage=memory; pruned=18,847,384; peak_ram=14,138MB
+Stage 3/3 found 873/1000: total cost=9; visible firings=7
+Found 873/1000: cost=9; visible firings=7
+  Replaying candidate 873: visited=1; queued=1; contexts=9,721
+Saved result 873: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 874/1000: total cost=9; visible firings=7
+Found 874/1000: cost=9; visible firings=7
+Saved result 874: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 875/1000: total cost=9; visible firings=7
+Found 875/1000: cost=9; visible firings=7
+Saved result 875: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 876/1000: total cost=9; visible firings=7
+Found 876/1000: cost=9; visible firings=7
+Saved result 876: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 877/1000: total cost=9; visible firings=7
+Found 877/1000: cost=9; visible firings=7
+Saved result 877: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 878/1000: total cost=9; visible firings=7
+Found 878/1000: cost=9; visible firings=7
+Saved result 878: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 879/1000: total cost=9; visible firings=7
+Found 879/1000: cost=9; visible firings=7
+Saved result 879: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 880/1000: total cost=9; visible firings=7
+Found 880/1000: cost=9; visible firings=7
+Saved result 880: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 881/1000: total cost=9; visible firings=7
+Found 881/1000: cost=9; visible firings=7
+Saved result 881: 4 colored variants; HTML=True; JSON=True
+  Stage 3/3: Expanded=316,031; queued=1,180,601; contexts=188,749; pairs=20,756,160; storage=memory; pruned=19,054,692; peak_ram=14,138MB
+Stage 3/3 found 882/1000: total cost=9; visible firings=7
+Found 882/1000: cost=9; visible firings=7
+Saved result 882: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 883/1000: total cost=9; visible firings=7
+Found 883/1000: cost=9; visible firings=7
+Saved result 883: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 884/1000: total cost=9; visible firings=7
+Found 884/1000: cost=9; visible firings=7
+Saved result 884: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 885/1000: total cost=9; visible firings=7
+Found 885/1000: cost=9; visible firings=7
+Saved result 885: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 886/1000: total cost=9; visible firings=7
+Found 886/1000: cost=9; visible firings=7
+Saved result 886: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 887/1000: total cost=9; visible firings=7
+Found 887/1000: cost=9; visible firings=7
+  Replaying candidate 887: visited=1; queued=1; contexts=9,721
+Saved result 887: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 888/1000: total cost=9; visible firings=7
+Found 888/1000: cost=9; visible firings=7
+Saved result 888: 4 colored variants; HTML=True; JSON=True
+  Stage 3/3: Generating successors: prefix_cost=7; added_cost=2; queued=1,220,293; contexts=188,749; pairs=21,083,552; storage=memory; pruned=19,353,680; peak_ram=14,138MB
+  Stage 3/3: Expanded=326,408; queued=1,220,593; contexts=188,749; pairs=21,237,120; storage=memory; pruned=19,519,072; peak_ram=14,152MB
+  Stage 3/3: Expanded=326,408; queued=1,220,410; contexts=188,749; pairs=21,779,544; storage=memory; pruned=20,123,560; peak_ram=14,355MB
+  Stage 3/3: Expanded=326,408; queued=1,220,261; contexts=188,749; pairs=22,322,928; storage=memory; pruned=20,727,544; peak_ram=14,559MB
+  Stage 3/3: Expanded=326,408; queued=1,220,183; contexts=188,749; pairs=22,618,752; storage=memory; pruned=21,057,112; peak_ram=16,552MB
+  Stage 3/3: Generating successors: prefix_cost=7; added_cost=2; queued=1,219,659; contexts=188,749; pairs=23,166,672; storage=memory; pruned=21,673,168; peak_ram=16,552MB
+Stage 3/3 found 889/1000: total cost=9; visible firings=7
+Found 889/1000: cost=9; visible firings=7
+  Replaying candidate 889: visited=1; queued=1; contexts=9,721
+Saved result 889: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 890/1000: total cost=9; visible firings=7
+Found 890/1000: cost=9; visible firings=7
+Saved result 890: 4 colored variants; HTML=True; JSON=True
+  Stage 3/3: Expanded=328,948; queued=1,230,013; contexts=188,749; pairs=23,659,072; storage=memory; pruned=22,191,912; peak_ram=16,552MB
+Stage 3/3 found 891/1000: total cost=9; visible firings=7
+Found 891/1000: cost=9; visible firings=7
+Saved result 891: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 892/1000: total cost=9; visible firings=7
+Found 892/1000: cost=9; visible firings=7
+Saved result 892: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 893/1000: total cost=9; visible firings=7
+Found 893/1000: cost=9; visible firings=7
+Saved result 893: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 894/1000: total cost=9; visible firings=7
+Found 894/1000: cost=9; visible firings=7
+Saved result 894: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 895/1000: total cost=9; visible firings=7
+Found 895/1000: cost=9; visible firings=7
+Saved result 895: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 896/1000: total cost=9; visible firings=7
+Found 896/1000: cost=9; visible firings=7
+Saved result 896: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 897/1000: total cost=9; visible firings=7
+Found 897/1000: cost=9; visible firings=7
+Saved result 897: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 898/1000: total cost=9; visible firings=7
+Found 898/1000: cost=9; visible firings=7
+Saved result 898: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 899/1000: total cost=9; visible firings=7
+Found 899/1000: cost=9; visible firings=7
+Saved result 899: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 900/1000: total cost=9; visible firings=7
+Found 900/1000: cost=9; visible firings=7
+Saved result 900: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 901/1000: total cost=9; visible firings=7
+Found 901/1000: cost=9; visible firings=7
+Saved result 901: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 902/1000: total cost=9; visible firings=7
+Found 902/1000: cost=9; visible firings=7
+Saved result 902: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 903/1000: total cost=9; visible firings=7
+Found 903/1000: cost=9; visible firings=7
+  Replaying candidate 903: visited=1; queued=1; contexts=9,721
+Saved result 903: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 904/1000: total cost=9; visible firings=7
+Found 904/1000: cost=9; visible firings=7
+Saved result 904: 4 colored variants; HTML=True; JSON=True
+  Stage 3/3: Expanded=349,107; queued=1,310,618; contexts=188,749; pairs=23,813,420; storage=memory; pruned=22,204,160; peak_ram=16,552MB
+  Stage 3/3: Generating successors: prefix_cost=7; added_cost=2; queued=1,311,462; contexts=188,749; pairs=24,355,904; storage=memory; pruned=22,808,624; peak_ram=16,718MB
+  Stage 3/3: Generating successors: prefix_cost=7; added_cost=2; queued=1,311,276; contexts=188,749; pairs=24,914,816; storage=memory; pruned=23,431,384; peak_ram=16,928MB
+  Stage 3/3: Generating successors: prefix_cost=7; added_cost=2; queued=1,311,166; contexts=188,749; pairs=25,469,552; storage=memory; pruned=24,047,224; peak_ram=17,136MB
+  Stage 3/3: Generating successors: prefix_cost=7; added_cost=2; queued=1,310,982; contexts=188,749; pairs=26,017,392; storage=memory; pruned=24,657,816; peak_ram=17,343MB
+  Stage 3/3: Generating successors: prefix_cost=7; added_cost=2; queued=1,310,842; contexts=188,749; pairs=26,395,376; storage=memory; pruned=25,079,224; peak_ram=17,485MB
+Stage 3/3 found 905/1000: total cost=9; visible firings=7
+Found 905/1000: cost=9; visible firings=7
+  Replaying candidate 905: visited=1; queued=1; contexts=9,721
+Saved result 905: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 906/1000: total cost=9; visible firings=7
+Found 906/1000: cost=9; visible firings=7
+Saved result 906: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 907/1000: total cost=9; visible firings=7
+Found 907/1000: cost=9; visible firings=7
+Saved result 907: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 908/1000: total cost=9; visible firings=7
+Found 908/1000: cost=9; visible firings=7
+Saved result 908: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 909/1000: total cost=9; visible firings=7
+Found 909/1000: cost=9; visible firings=7
+Saved result 909: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 910/1000: total cost=9; visible firings=7
+Found 910/1000: cost=9; visible firings=7
+Saved result 910: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 911/1000: total cost=9; visible firings=7
+Found 911/1000: cost=9; visible firings=7
+Saved result 911: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 912/1000: total cost=9; visible firings=7
+Found 912/1000: cost=9; visible firings=7
+Saved result 912: 4 colored variants; HTML=True; JSON=True
+  Stage 3/3: Expanded=360,887; queued=1,356,619; contexts=188,749; pairs=26,716,332; storage=memory; pruned=25,341,380; peak_ram=17,663MB
+Stage 3/3 found 913/1000: total cost=9; visible firings=7
+Found 913/1000: cost=9; visible firings=7
+Saved result 913: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 914/1000: total cost=9; visible firings=7
+Found 914/1000: cost=9; visible firings=7
+Saved result 914: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 915/1000: total cost=9; visible firings=7
+Found 915/1000: cost=9; visible firings=7
+Saved result 915: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 916/1000: total cost=9; visible firings=7
+Found 916/1000: cost=9; visible firings=7
+Saved result 916: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 917/1000: total cost=9; visible firings=7
+Found 917/1000: cost=9; visible firings=7
+Saved result 917: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 918/1000: total cost=9; visible firings=7
+Found 918/1000: cost=9; visible firings=7
+Saved result 918: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 919/1000: total cost=9; visible firings=7
+Found 919/1000: cost=9; visible firings=7
+  Replaying candidate 919: visited=1; queued=1; contexts=9,721
+Saved result 919: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 920/1000: total cost=9; visible firings=7
+Found 920/1000: cost=9; visible firings=7
+Saved result 920: 4 colored variants; HTML=True; JSON=True
+  Stage 3/3: Generating successors: prefix_cost=7; added_cost=2; queued=1,402,885; contexts=188,749; pairs=27,009,808; storage=memory; pruned=25,573,120; peak_ram=17,869MB
+  Stage 3/3: Generating successors: prefix_cost=7; added_cost=2; queued=1,402,699; contexts=188,749; pairs=27,563,104; storage=memory; pruned=26,189,824; peak_ram=18,078MB
+  Stage 3/3: Generating successors: prefix_cost=7; added_cost=2; queued=1,402,522; contexts=188,749; pairs=28,116,760; storage=memory; pruned=26,806,384; peak_ram=18,286MB
+  Stage 3/3: Generating successors: prefix_cost=7; added_cost=2; queued=1,402,390; contexts=188,749; pairs=28,665,400; storage=memory; pruned=27,416,464; peak_ram=18,492MB
+  Stage 3/3: Generating successors: prefix_cost=7; added_cost=2; queued=1,402,201; contexts=188,749; pairs=29,218,816; storage=memory; pruned=28,033,192; peak_ram=18,700MB
+Stage 3/3 found 921/1000: total cost=9; visible firings=7
+Found 921/1000: cost=9; visible firings=7
+  Replaying candidate 921: visited=1; queued=1; contexts=9,721
+Saved result 921: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 922/1000: total cost=9; visible firings=7
+Found 922/1000: cost=9; visible firings=7
+Saved result 922: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 923/1000: total cost=9; visible firings=7
+Found 923/1000: cost=9; visible firings=7
+Saved result 923: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 924/1000: total cost=9; visible firings=7
+Found 924/1000: cost=9; visible firings=7
+Saved result 924: 4 colored variants; HTML=True; JSON=True
+  Stage 3/3: Expanded=376,842; queued=1,420,896; contexts=188,749; pairs=29,672,608; storage=memory; pruned=28,490,812; peak_ram=18,893MB
+Stage 3/3 found 925/1000: total cost=9; visible firings=7
+Found 925/1000: cost=9; visible firings=7
+Saved result 925: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 926/1000: total cost=9; visible firings=7
+Found 926/1000: cost=9; visible firings=7
+Saved result 926: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 927/1000: total cost=9; visible firings=7
+Found 927/1000: cost=9; visible firings=7
+Saved result 927: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 928/1000: total cost=9; visible firings=7
+Found 928/1000: cost=9; visible firings=7
+Saved result 928: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 929/1000: total cost=9; visible firings=7
+Found 929/1000: cost=9; visible firings=7
+Saved result 929: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 930/1000: total cost=9; visible firings=7
+Found 930/1000: cost=9; visible firings=7
+Saved result 930: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 931/1000: total cost=9; visible firings=7
+Found 931/1000: cost=9; visible firings=7
+Saved result 931: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 932/1000: total cost=9; visible firings=7
+Found 932/1000: cost=9; visible firings=7
+Saved result 932: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 933/1000: total cost=9; visible firings=7
+Found 933/1000: cost=9; visible firings=7
+Saved result 933: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 934/1000: total cost=9; visible firings=7
+Found 934/1000: cost=9; visible firings=7
+Saved result 934: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 935/1000: total cost=9; visible firings=7
+Found 935/1000: cost=9; visible firings=7
+  Replaying candidate 935: visited=1; queued=1; contexts=9,721
+Saved result 935: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 936/1000: total cost=9; visible firings=7
+Found 936/1000: cost=9; visible firings=7
+Saved result 936: 4 colored variants; HTML=True; JSON=True
+  Stage 3/3: Generating successors: prefix_cost=7; added_cost=2; queued=1,494,203; contexts=188,749; pairs=29,832,648; storage=memory; pruned=28,527,448; peak_ram=19,045MB
+  Stage 3/3: Generating successors: prefix_cost=7; added_cost=2; queued=1,494,019; contexts=188,749; pairs=30,391,560; storage=memory; pruned=29,150,200; peak_ram=19,254MB
+  Stage 3/3: Generating successors: prefix_cost=7; added_cost=2; queued=1,493,837; contexts=188,749; pairs=30,939,480; storage=memory; pruned=29,760,760; peak_ram=19,461MB
+  Stage 3/3: Generating successors: prefix_cost=7; added_cost=2; queued=1,493,722; contexts=188,749; pairs=31,494,016; storage=memory; pruned=30,376,680; peak_ram=19,669MB
+  Stage 3/3: Generating successors: prefix_cost=7; added_cost=2; queued=1,493,538; contexts=188,749; pairs=32,041,856; storage=memory; pruned=30,987,272; peak_ram=19,875MB
+  Stage 3/3: Generating successors: prefix_cost=7; added_cost=2; queued=1,493,376; contexts=188,749; pairs=32,568,432; storage=memory; pruned=31,573,192; peak_ram=20,073MB
+Stage 3/3 found 937/1000: total cost=9; visible firings=7
+Found 937/1000: cost=9; visible firings=7
+  Replaying candidate 937: visited=1; queued=1; contexts=9,721
+Saved result 937: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 938/1000: total cost=9; visible firings=7
+Found 938/1000: cost=9; visible firings=7
+Saved result 938: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 939/1000: total cost=9; visible firings=7
+Found 939/1000: cost=9; visible firings=7
+Saved result 939: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 940/1000: total cost=9; visible firings=7
+Found 940/1000: cost=9; visible firings=7
+Saved result 940: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 941/1000: total cost=9; visible firings=7
+Found 941/1000: cost=9; visible firings=7
+Saved result 941: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 942/1000: total cost=9; visible firings=7
+Found 942/1000: cost=9; visible firings=7
+Saved result 942: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 943/1000: total cost=9; visible firings=7
+Found 943/1000: cost=9; visible firings=7
+Saved result 943: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 944/1000: total cost=9; visible firings=7
+Found 944/1000: cost=9; visible firings=7
+Saved result 944: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 945/1000: total cost=9; visible firings=7
+Found 945/1000: cost=9; visible firings=7
+Saved result 945: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 946/1000: total cost=9; visible firings=7
+Found 946/1000: cost=9; visible firings=7
+Saved result 946: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 947/1000: total cost=9; visible firings=7
+Found 947/1000: cost=9; visible firings=7
+Saved result 947: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 948/1000: total cost=9; visible firings=7
+Found 948/1000: cost=9; visible firings=7
+Saved result 948: 4 colored variants; HTML=True; JSON=True
+  Stage 3/3: Expanded=412,057; queued=1,560,206; contexts=188,749; pairs=32,766,880; storage=memory; pruned=31,652,488; peak_ram=20,230MB
+Stage 3/3 found 949/1000: total cost=9; visible firings=7
+Found 949/1000: cost=9; visible firings=7
+Saved result 949: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 950/1000: total cost=9; visible firings=7
+Found 950/1000: cost=9; visible firings=7
+Saved result 950: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 951/1000: total cost=9; visible firings=7
+Found 951/1000: cost=9; visible firings=7
+  Replaying candidate 951: visited=1; queued=1; contexts=9,721
+Saved result 951: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 952/1000: total cost=9; visible firings=7
+Found 952/1000: cost=9; visible firings=7
+Saved result 952: 4 colored variants; HTML=True; JSON=True
+  Stage 3/3: Generating successors: prefix_cost=7; added_cost=2; queued=1,585,399; contexts=188,749; pairs=33,176,528; storage=memory; pruned=32,061,328; peak_ram=20,415MB
+  Stage 3/3: Generating successors: prefix_cost=7; added_cost=2; queued=1,585,217; contexts=188,749; pairs=33,724,448; storage=memory; pruned=32,671,888; peak_ram=20,622MB
+  Stage 3/3: Generating successors: prefix_cost=7; added_cost=2; queued=1,585,059; contexts=188,749; pairs=34,273,328; storage=memory; pruned=33,282,064; peak_ram=20,828MB
+  Stage 3/3: Generating successors: prefix_cost=7; added_cost=2; queued=1,584,878; contexts=188,749; pairs=34,815,752; storage=memory; pruned=33,886,528; peak_ram=21,032MB
+  Stage 3/3: Generating successors: prefix_cost=7; added_cost=2; queued=1,584,698; contexts=188,749; pairs=35,352,680; storage=memory; pruned=34,484,896; peak_ram=21,234MB
+Stage 3/3 found 953/1000: total cost=9; visible firings=7
+Found 953/1000: cost=9; visible firings=7
+  Replaying candidate 953: visited=1; queued=1; contexts=9,721
+Saved result 953: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 954/1000: total cost=9; visible firings=7
+Found 954/1000: cost=9; visible firings=7
+Saved result 954: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 955/1000: total cost=9; visible firings=7
+Found 955/1000: cost=9; visible firings=7
+Saved result 955: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 956/1000: total cost=9; visible firings=7
+Found 956/1000: cost=9; visible firings=7
+Saved result 956: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 957/1000: total cost=9; visible firings=7
+Found 957/1000: cost=9; visible firings=7
+Saved result 957: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 958/1000: total cost=9; visible firings=7
+Found 958/1000: cost=9; visible firings=7
+Saved result 958: 4 colored variants; HTML=True; JSON=True
+  Stage 3/3: Expanded=427,914; queued=1,624,191; contexts=188,749; pairs=35,712,108; storage=memory; pruned=34,789,724; peak_ram=21,416MB
+Stage 3/3 found 959/1000: total cost=9; visible firings=7
+Found 959/1000: cost=9; visible firings=7
+Saved result 959: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 960/1000: total cost=9; visible firings=7
+Found 960/1000: cost=9; visible firings=7
+Saved result 960: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 961/1000: total cost=9; visible firings=7
+Found 961/1000: cost=9; visible firings=7
+Saved result 961: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 962/1000: total cost=9; visible firings=7
+Found 962/1000: cost=9; visible firings=7
+Saved result 962: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 963/1000: total cost=9; visible firings=7
+Found 963/1000: cost=9; visible firings=7
+Saved result 963: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 964/1000: total cost=9; visible firings=7
+Found 964/1000: cost=9; visible firings=7
+Saved result 964: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 965/1000: total cost=9; visible firings=7
+Found 965/1000: cost=9; visible firings=7
+Saved result 965: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 966/1000: total cost=9; visible firings=7
+Found 966/1000: cost=9; visible firings=7
+Saved result 966: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 967/1000: total cost=9; visible firings=7
+Found 967/1000: cost=9; visible firings=7
+  Replaying candidate 967: visited=1; queued=1; contexts=9,721
+Saved result 967: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 968/1000: total cost=9; visible firings=7
+Found 968/1000: cost=9; visible firings=7
+Saved result 968: 4 colored variants; HTML=True; JSON=True
+  Stage 3/3: Generating successors: prefix_cost=7; added_cost=2; queued=1,676,745; contexts=188,749; pairs=35,961,736; storage=memory; pruned=34,972,648; peak_ram=21,576MB
+  Stage 3/3: Generating successors: prefix_cost=7; added_cost=2; queued=1,676,564; contexts=188,749; pairs=36,504,160; storage=memory; pruned=35,577,112; peak_ram=21,780MB
+  Stage 3/3: Generating successors: prefix_cost=7; added_cost=2; queued=1,676,384; contexts=188,749; pairs=37,041,088; storage=memory; pruned=36,175,480; peak_ram=21,982MB
+  Stage 3/3: Generating successors: prefix_cost=7; added_cost=2; queued=1,676,262; contexts=188,749; pairs=37,578,736; storage=memory; pruned=36,773,272; peak_ram=22,184MB
+  Stage 3/3: Generating successors: prefix_cost=7; added_cost=2; queued=1,676,082; contexts=188,749; pairs=38,115,664; storage=memory; pruned=37,371,640; peak_ram=22,387MB
+  Stage 3/3: Expanded=442,412; queued=1,681,220; contexts=188,749; pairs=38,652,032; storage=memory; pruned=37,939,152; peak_ram=22,588MB
+Stage 3/3 found 969/1000: total cost=9; visible firings=7
+Found 969/1000: cost=9; visible firings=7
+  Replaying candidate 969: visited=1; queued=1; contexts=9,721
+Saved result 969: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 970/1000: total cost=9; visible firings=7
+Found 970/1000: cost=9; visible firings=7
+Saved result 970: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 971/1000: total cost=9; visible firings=7
+Found 971/1000: cost=9; visible firings=7
+Saved result 971: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 972/1000: total cost=9; visible firings=7
+Found 972/1000: cost=9; visible firings=7
+Saved result 972: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 973/1000: total cost=9; visible firings=7
+Found 973/1000: cost=9; visible firings=7
+Saved result 973: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 974/1000: total cost=9; visible firings=7
+Found 974/1000: cost=9; visible firings=7
+Saved result 974: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 975/1000: total cost=9; visible firings=7
+Found 975/1000: cost=9; visible firings=7
+Saved result 975: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 976/1000: total cost=9; visible firings=7
+Found 976/1000: cost=9; visible firings=7
+Saved result 976: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 977/1000: total cost=9; visible firings=7
+Found 977/1000: cost=9; visible firings=7
+Saved result 977: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 978/1000: total cost=9; visible firings=7
+Found 978/1000: cost=9; visible firings=7
+Saved result 978: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 979/1000: total cost=9; visible firings=7
+Found 979/1000: cost=9; visible firings=7
+Saved result 979: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 980/1000: total cost=9; visible firings=7
+Found 980/1000: cost=9; visible firings=7
+Saved result 980: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 981/1000: total cost=9; visible firings=7
+Found 981/1000: cost=9; visible firings=7
+Saved result 981: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 982/1000: total cost=9; visible firings=7
+Found 982/1000: cost=9; visible firings=7
+Saved result 982: 4 colored variants; HTML=True; JSON=True
+  Stage 3/3: Expanded=460,400; queued=1,752,437; contexts=188,749; pairs=38,790,028; storage=memory; pruned=37,951,396; peak_ram=22,732MB
+Stage 3/3 found 983/1000: total cost=9; visible firings=7
+Found 983/1000: cost=9; visible firings=7
+  Replaying candidate 983: visited=1; queued=1; contexts=9,721
+Saved result 983: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 984/1000: total cost=9; visible firings=7
+Found 984/1000: cost=9; visible firings=7
+Saved result 984: 4 colored variants; HTML=True; JSON=True
+  Stage 3/3: Generating successors: prefix_cost=7; added_cost=2; queued=1,767,940; contexts=188,749; pairs=39,245,160; storage=memory; pruned=38,439,616; peak_ram=22,924MB
+  Stage 3/3: Generating successors: prefix_cost=7; added_cost=2; queued=1,767,757; contexts=188,749; pairs=39,787,584; storage=memory; pruned=39,044,104; peak_ram=23,129MB
+  Stage 3/3: Generating successors: prefix_cost=7; added_cost=2; queued=1,767,675; contexts=188,749; pairs=39,995,712; storage=memory; pruned=39,276,160; peak_ram=23,207MB
+  Stage 3/3: Generating successors: prefix_cost=7; added_cost=2; queued=1,767,600; contexts=188,749; pairs=40,407,912; storage=memory; pruned=39,733,360; peak_ram=25,356MB
+  Stage 3/3: Generating successors: prefix_cost=7; added_cost=2; queued=1,767,420; contexts=188,749; pairs=40,944,840; storage=memory; pruned=40,331,728; peak_ram=25,356MB
+  Stage 3/3: Generating successors: prefix_cost=7; added_cost=2; queued=1,767,242; contexts=188,749; pairs=41,470,776; storage=memory; pruned=40,917,904; peak_ram=25,356MB
+Stage 3/3 found 985/1000: total cost=9; visible firings=7
+Found 985/1000: cost=9; visible firings=7
+  Replaying candidate 985: visited=1; queued=1; contexts=9,721
+Saved result 985: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 986/1000: total cost=9; visible firings=7
+Found 986/1000: cost=9; visible firings=7
+Saved result 986: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 987/1000: total cost=9; visible firings=7
+Found 987/1000: cost=9; visible firings=7
+Saved result 987: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 988/1000: total cost=9; visible firings=7
+Found 988/1000: cost=9; visible firings=7
+Saved result 988: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 989/1000: total cost=9; visible firings=7
+Found 989/1000: cost=9; visible firings=7
+Saved result 989: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 990/1000: total cost=9; visible firings=7
+Found 990/1000: cost=9; visible firings=7
+Saved result 990: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 991/1000: total cost=9; visible firings=7
+Found 991/1000: cost=9; visible firings=7
+Saved result 991: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 992/1000: total cost=9; visible firings=7
+Found 992/1000: cost=9; visible firings=7
+Saved result 992: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 993/1000: total cost=9; visible firings=7
+Found 993/1000: cost=9; visible firings=7
+Saved result 993: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 994/1000: total cost=9; visible firings=7
+Found 994/1000: cost=9; visible firings=7
+Saved result 994: 4 colored variants; HTML=True; JSON=True
+  Stage 3/3: Expanded=477,336; queued=1,819,657; contexts=188,749; pairs=41,746,304; storage=memory; pruned=41,100,828; peak_ram=25,356MB
+Stage 3/3 found 995/1000: total cost=9; visible firings=7
+Found 995/1000: cost=9; visible firings=7
+Saved result 995: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 996/1000: total cost=9; visible firings=7
+Found 996/1000: cost=9; visible firings=7
+Saved result 996: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 997/1000: total cost=9; visible firings=7
+Found 997/1000: cost=9; visible firings=7
+Saved result 997: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 998/1000: total cost=9; visible firings=7
+Found 998/1000: cost=9; visible firings=7
+Saved result 998: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 999/1000: total cost=9; visible firings=7
+Found 999/1000: cost=9; visible firings=7
+  Replaying candidate 999: visited=1; queued=1; contexts=9,721
+Saved result 999: 4 colored variants; HTML=True; JSON=True
+Stage 3/3 found 1000/1000: total cost=9; visible firings=7
+Found 1000/1000: cost=9; visible firings=7
+Saved result 1000: 4 colored variants; HTML=True; JSON=True
+JSON: /home/template/Verification/extension_1/pnpro_generic_paths_extended/results/tcp_probes.jsonl (1000 paths)
+JSON variants: /home/template/Verification/extension_1/pnpro_generic_paths_extended/results/tcp_probes_color_variants.jsonl (4000 variants)
+Status=staged_complete; results=1000/1000; folder=/home/template/Verification/extension_1/pnpro_generic_paths_extended/results
+Open: /home/template/Verification/extension_1/pnpro_generic_paths_extended/results/index.html
