@@ -2,7 +2,7 @@
 """Convert a probes .jsonl file into cendpi-style .yml files (one per probe).
 
 This supplied converter uses automatic sender SEQ/ACK: source numbers are
-comments, and symbolic choices require the separate execution graph to recover.
+comments; this converter does not evaluate symbolic CPN header choices.
 It also adds SYN options; its YAML is not an exact replay of the CPN headers.
 Only default input/output paths were changed for this bundle.
 
@@ -18,7 +18,7 @@ from pathlib import Path
 
 # ---------------- Parameters ----------------
 HERE = Path(__file__).resolve().parent
-INPUT_JSON_FILE = HERE / "results_semantic" / "tcp_probes.jsonl"
+INPUT_JSON_FILE = HERE / "results" / "tcp_probes.jsonl"
 # For every ISN variant, use "tcp_probes_color_variants.jsonl" above.
 OUTPUT_FOLDER = HERE / "yaml_output"  # created if missing
 # --------------------------------------------
@@ -129,6 +129,8 @@ def main():
             except json.JSONDecodeError as e:
                 print(f"line {lineno}: invalid JSON ({e}); skipped", file=sys.stderr)
                 continue
+            if not isinstance(rec.get("Packets"), list):
+                raise ValueError(f"line {lineno}: expected TCP packet JSON with a Packets array; generic CPN firing JSON cannot be converted")
             path = os.path.join(OUTPUT_FOLDER, safe_name(rec["Probe"]) + ".yml")
             with open(path, "w", encoding="utf-8", newline="\n") as out:
                 out.write(probe_yaml(rec))
