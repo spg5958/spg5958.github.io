@@ -15,7 +15,7 @@ Each run writes only two files:
 
 Open `results/index.html` in a browser. On macOS, use `open results/index.html`. No local web server is required. The script works from another terminal directory; relative output paths are resolved beside the Python file.
 
-Individual SVG figures, a packet CSV, and the future trial plan are available through download buttons in the page. They are **not automatically written** into the results folder. The script does not delete files left by older versions; use a fresh folder if you want it to contain exactly these two files.
+Packet-exchange SVGs, byte-interval SVGs, a packet CSV, and the future trial plan are available through download buttons in the page. They are **not automatically written** into the results folder. The script does not delete files left by older versions; use a fresh folder if you want it to contain exactly these two files.
 
 The generator runs offline. It does not send packets, calibrate TTL, replay Linux TCP, or measure any DPI.
 
@@ -73,6 +73,23 @@ The program calculates all byte bindings after serializing the current domain pa
 If the names are identical, no differing hostname bytes exist and difference landmarks fall back to the whole hostname span. Such inputs cannot create target/benign byte conflicts.
 
 Change the domain variables and rerun the generator to regenerate bindings and payloads. Do not reuse old literal payload bytes merely by editing the bindings.
+
+## Reading the corrected byte-interval diagrams
+
+The horizontal axis is a linear map of bytes in the serialized TLS record, starting at `TLS_START`. TCP/IP headers are outside this axis. `SNI` marks the first hostname byte within the SNI extension, not the start of the whole extension.
+
+The first two reference rows show the complete target (`T`) and benign (`B`) ClientHello templates. Packet rows below them appear in send order and show only their own payload intervals on exactly the same coordinate axis.
+
+- **Gray** rectangles contain TLS fields outside that template's hostname.
+- **Orange / teal** cells contain hostname bytes copied from `T` / `B`.
+- Each character is centered in its actual one-byte cell. A hostname label is never placed at the start of a packet that also carries preceding TLS fields.
+- The packet label `T` or `B` identifies the source template; it does not mean every byte in the packet belongs to the domain name.
+- Each template's own `sni_start` and `sni_end` determine its colored extent. For unequal-length names, bytes beyond the shorter hostname remain gray even when the other template has hostname text at those same offsets. Both name-end markers are shown separately.
+- Long records scroll horizontally rather than compressing letters into overlapping text or omitting a hostname suffix. Hover over a byte to see its symbolic offset and hexadecimal value.
+
+For the example packet `[TLS_START, SNI+2)` from the target template, the long prefix is gray and only the final two hostname cells contain `a` and `b`, immediately after `SNI`. For `[SNI+4, TLS_END)` from the benign template, `xygh.example` occupies its real hostname cells, followed by gray TLS fields.
+
+Use **Download interval SVG** to save this corrected diagram as a standalone vector image. This update changes visualization only: interval bindings, payloads, packet schedules, search, probe selection, and bundles are unchanged.
 
 ## Common-region labels in cut symbols
 

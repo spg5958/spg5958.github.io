@@ -1551,6 +1551,7 @@ html[data-theme="dark"] .diagram svg [fill="#087f8d"]{fill:#60d6dd}
 html[data-theme="dark"] .diagram svg [stroke="#087f8d"]{stroke:#60d6dd}
 html[data-theme="dark"] .diagram svg [fill="#bb493c"],html[data-theme="dark"] .diagram svg [fill="#be493c"]{fill:#ff9b8f}
 html[data-theme="dark"] .diagram svg [fill="#7654a8"]{fill:#c8a9f2}
+html[data-theme="dark"] .byte-intervals .tls-framing{fill:#334456}
 html[data-theme="dark"] .diagram svg rect[fill="#c78335"]{fill:#92550e}
 html[data-theme="dark"] .diagram svg rect[fill="#2292a0"]{fill:#117286}
 html[data-theme="dark"] .diagram svg [stroke="#cad6e1"],html[data-theme="dark"] .diagram svg [stroke="#dfe5ec"],html[data-theme="dark"] .diagram svg [stroke="#d7e0e8"],html[data-theme="dark"] .diagram svg [stroke="#b5c3d2"]{stroke:#3a5068}
@@ -1644,19 +1645,82 @@ function sequence(p){
   return svg+`<text x="500" y="${height-23}" text-anchor="middle" fill="#6c7f90" font-size="11">Symbols bind once for this domain pair. Linux data frontier does not advance.</text></g></svg>`;
 }
 
+// Split a packet only for drawing. Both templates keep the original TCP axis;
+// each template's own hostname boundaries decide which bytes get a color.
+function intervalParts(start,end,record){
+  const hostnameStart=record.sni_start,hostnameEnd=record.sni_end,parts=[];
+  const add=(kind,a,b)=>{if(a<b)parts.push({kind,start:a,end:b});};
+  add('framing',start,Math.min(end,hostnameStart));
+  add('hostname',Math.max(start,hostnameStart),Math.min(end,hostnameEnd));
+  add('framing',Math.max(start,hostnameEnd),end);
+  return parts;
+}
+
 function intervals(p){
-  const segs=p.segments||[],bindings=T.bindings||{},length=T.length;
-  const x0=185,width=745,height=130+segs.length*55,x=name=>x0+bindings[name]/length*width;
-  let svg=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 ${height}" role="img" aria-label="Symbolic intervals on one shared TCP sequence axis"><rect width="1000" height="${height}" fill="white"/><rect x="${x('SNI')}" y="42" width="${x('SNI_END')-x('SNI')}" height="${height-77}" fill="#f0eaf8"/><g font-family="Helvetica,Arial,sans-serif" fill="#63788b" font-size="10">`;
-  for(const [symbol,offset,anchor] of [['TLS_START',15,'start'],['SNI',15,'end'],['SNI_END',32,'start'],['TLS_END',15,'end']]){
-    svg+=`<line x1="${x(symbol)}" x2="${x(symbol)}" y1="40" y2="${height-30}" stroke="#dfe5ec"/><text x="${x(symbol)}" y="${offset}" text-anchor="${anchor}">${symbol}</text>`;
+  const segs=p.segments||[],bindings=T.bindings||{},records=T.records||{},length=T.length;
+  // One linear scale for every row. Wide records scroll instead of shrinking
+  // hostname letters until they overlap or truncating part of the domain.
+  const x0=185,width=Math.max(745,length*8),viewWidth=x0+width+36;
+  const packetY=274,rowPitch=82,plotBottom=packetY+segs.length*rowPitch,height=plotBottom+48;
+  const x=offset=>x0+offset/length*width,byteWidth=width/length;
+  const coordinate=offset=>offset===bindings.TLS_START?'TLS_START':offset===bindings.TLS_END?'TLS_END':offset===bindings.SNI?'SNI':`SNI${offset>bindings.SNI?'+':''}${offset-bindings.SNI}`;
+  let svg=`<svg xmlns="http://www.w3.org/2000/svg" class="byte-intervals" style="min-width:${Math.max(1000,viewWidth>1200?viewWidth:1000)}px" viewBox="0 0 ${viewWidth} ${height}" role="img" aria-label="TLS byte intervals with hostname characters at their exact stream positions">
+    <title>Packet payload ranges and hostname byte positions</title>
+    <desc>Gray rectangles contain TLS fields outside the hostname. Orange and teal byte cells contain hostname bytes from templates T and B. Every row uses the same linear TCP payload coordinate axis.</desc>
+    <rect width="${viewWidth}" height="${height}" fill="white"/>
+    <g font-family="Helvetica,Arial,sans-serif" fill="#63788b" font-size="10.5">
+    <text x="15" y="22" fill="#183147" font-size="13" font-weight="700">TLS record bytes · one shared TCP payload axis</text>
+    <rect class="tls-framing" x="185" y="36" width="14" height="12" fill="#e2e8ef"/>
+    <text x="205" y="46">TLS fields outside hostname</text>
+    <rect x="415" y="36" width="14" height="12" fill="#c78335"/><text x="435" y="46">T hostname bytes</text>
+    <rect x="565" y="36" width="14" height="12" fill="#2292a0"/><text x="585" y="46">B hostname bytes</text>`;
+  const sameEnd=records.T.sni_end===records.B.sni_end;
+  const ticks=[['TLS_START',76,'start'],['SNI',94,'start'],['SNI_END',76,'end'],['TLS_END',76,'end']];
+  for(const [symbol,y,anchor] of ticks){
+    const position=bindings[symbol];
+    svg+=`<line x1="${x(position)}" x2="${x(position)}" y1="138" y2="${plotBottom-14}" stroke="#dfe5ec"/><text x="${x(position)}" y="${y}" text-anchor="${anchor}">${symbol}</text>`;
   }
+  if(sameEnd){
+    svg+=`<text x="${x(records.T.sni_end)}" y="112" text-anchor="end">TARGET_SNI_END = BENIGN_SNI_END</text>`;
+  }else{
+    for(const [key,label,y] of [['T','TARGET_SNI_END',112],['B','BENIGN_SNI_END',129]]){
+      svg+=`<line x1="${x(records[key].sni_end)}" x2="${x(records[key].sni_end)}" y1="138" y2="${plotBottom-14}" stroke="#dfe5ec" stroke-dasharray="3 4"/><text x="${x(records[key].sni_end)}" y="${y}" text-anchor="end">${label}</text>`;
+    }
+  }
+  function drawRange(start,end,key,y,row){
+    const record=records[key],color=key==='T'?'#c78335':'#2292a0';
+    let out=`<g class="byte-row" data-row="${row}" data-template="${key}" data-start="${start}" data-end="${end}">`;
+    for(const part of intervalParts(start,end,record)){
+      const a=part.start,b=part.end,w=x(b)-x(a),hostname=part.kind==='hostname';
+      out+=`<g class="byte-part" data-kind="${part.kind}" data-start="${a}" data-end="${b}"><title>${E(`${key}: [${coordinate(a)}, ${coordinate(b)}) · ${b-a} ${hostname?'hostname':'other TLS'} bytes`)}</title><rect class="${hostname?'hostname-range':'tls-framing'}" x="${x(a)}" y="${y}" width="${w}" height="24" fill="${hostname?color:'#e2e8ef'}"/>`;
+      if(hostname){
+        // Center each ASCII/IDNA byte in its own true stream cell. A hostname
+        // fragment is never anchored at the beginning of the whole packet.
+        for(let position=a;position<b;position++){
+          const hex=record.record_hex.slice(position*2,position*2+2),character=String.fromCharCode(parseInt(hex,16));
+          out+=`<line x1="${x(position)}" x2="${x(position)}" y1="${y}" y2="${y+24}" stroke="white" stroke-opacity="0.25"/><text class="hostname-byte" data-byte="${position}" x="${x(position)+byteWidth/2}" y="${y+16}" fill="white" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="11" text-anchor="middle"><title>${E(`${coordinate(position)} · 0x${hex}`)}</title>${E(character)}</text>`;
+        }
+      }else{
+        const label=b<=record.sni_start?'TLS fields before hostname':'TLS fields after hostname';
+        if(w>label.length*6+12)out+=`<text class="framing-label" x="${(x(a)+x(b))/2}" y="${y+16}" text-anchor="middle" fill="#63788b">${label}</text>`;
+      }
+      out+='</g>';
+    }
+    out+=`<rect x="${x(start)}" y="${y}" width="${x(end)-x(start)}" height="24" fill="none" stroke="#738295" stroke-width="0.6"/>`;
+    return out+'</g>';
+  }
+  for(const [key,y,label] of [['T',153,'Template T · target'],['B',196,'Template B · benign']]){
+    svg+=`<text x="15" y="${y+16}" font-size="11.5" fill="#183147">${label}</text>`;
+    svg+=drawRange(0,length,key,y,`template-${key}`);
+  }
+  svg+=`<text x="15" y="244" font-size="11.5" font-weight="700" fill="#183147">Send order ↓</text><text x="185" y="244">Reference rows above show the complete templates; packet rows below show only transmitted slices.</text>`;
   segs.forEach((s,i)=>{
-    const y=64+i*55,color=s.variant==='T'?'#c78335':'#2292a0';
-    svg+=`<text x="15" y="${y+15}" font-size="12">Packet ${i+1} · ${s.variant}</text><text x="185" y="${y-17}" fill="#63788b">${E(s.interval)}</text><text x="185" y="${y-5}" fill="#63788b" font-size="9">${E(s.start_region)} → ${E(s.end_region)}</text><rect x="${x(s.start)}" y="${y}" width="${Math.max(2,x(s.end)-x(s.start))}" height="23" rx="3" fill="${color}"/><title>${E(s.interval)}</title>`;
-    if(s.hostname_slice)svg+=`<text x="${x(s.start)+4}" y="${y+16}" fill="white">${E(s.hostname_slice.length>32?s.hostname_slice.slice(0,29)+'…':s.hostname_slice)}</text>`;
+    const y=packetY+i*rowPitch,start=bindings[s.start],end=bindings[s.end];
+    svg+=`<text x="15" y="${y+16}" font-size="12" fill="#183147">Packet ${i+1} · ${E(s.variant)}</text><text x="185" y="${y-10}">${E(s.interval)}</text><text x="${x(length)}" y="${y-10}" text-anchor="end">${end-start} payload bytes</text>`;
+    svg+=drawRange(start,end,s.variant,y,`packet-${i+1}`);
+    svg+=`<text x="185" y="${y+41}" font-size="9.5">${E(s.start_region)} → ${E(s.end_region)}</text>`;
   });
-  return svg+`<text x="185" y="${height-7}" fill="#63788b">SNI_END is the longer-name boundary. Each domain's own end is defined separately.</text></g></svg>`;
+  return svg+`<text x="185" y="${height-26}">One character per hostname byte. Gray parts carry TLS fields, not domain text. TCP/IP headers are outside this axis.</text><text x="185" y="${height-9}">SNI marks the hostname start; SNI_END marks the longer name's end. Each template retains its own hostname end.</text></g></svg>`;
 }
 
 function select(id){
@@ -1672,7 +1736,7 @@ function select(id){
     </div>
     <section class="section"><div class="flex"><h3>Packet exchange</h3><button class="smallbtn" id="downloadsvg">Download SVG</button></div><div class="diagram" id="seqfigure">${sequence(p)}</div></section>
     <section class="section"><h3>Common and differing hostname regions</h3>${regionMap()}</section>
-    <section class="section"><h3>Symbolic byte intervals</h3><p>Every packet uses the same shared TCP coordinate system. Symbols are resolved after serializing this pair of domain names.</p><div class="diagram">${intervals(p)}</div>
+    <section class="section"><div class="flex"><h3>Symbolic byte intervals</h3><button class="smallbtn" id="downloadintervalsvg">Download interval SVG</button></div><p>All rows share one linear TCP payload byte axis. Gray shows TLS fields outside the hostname; colored cells show hostname characters at their actual byte positions. T/B identify the source ClientHello template. Complete templates appear first, followed by packet slices in send order. Long records scroll horizontally to keep every character legible.</p><div class="diagram" id="intervalfigure">${intervals(p)}</div>
       <div class="tablewrap"><table><thead><tr><th>#</th><th>Symbolic interval</th><th>SEQ</th><th>Bytes</th><th>Template</th><th>SNI substring</th><th>TTL / checksum</th></tr></thead><tbody>
       ${segs.map((s,i)=>`<tr><td>${i+1}</td><td class="mono">${E(s.interval)}<div class="muted">${E(s.start_label)}<br>${E(s.end_label)}</div></td><td class="mono">${E(s.seq_expression)}</td><td>${s.payload_bytes}</td><td>${s.variant}</td><td class="mono">${E(s.hostname_slice)}</td><td>${E(s.visibility==='full'?'ordinary TTL':'server-expiring TTL')} / ${E(s.checksum)}</td></tr>`).join('')}
       </tbody></table></div><p class="caption">All ACK fields use SERVER_ISN+1. Every framing packet and gap fill counts toward the data-packet bound.</p>
@@ -1680,6 +1744,7 @@ function select(id){
     <section class="section"><h3>Template validity and length differences</h3><div class="callout">${E(profile.note||'')}</div><p>All-target and all-benign controls reconstruct their independently validated complete templates using exactly the same intervals and packet classes. No mixed-stream reconstruction policy or DPI outcome is predicted.</p></section>
     <section class="section"><h3>Execution and interpretation</h3><p>Establish a real ordinary connection and learn the actual server ISN. Calibrate visibility, checksums and the policy detector before executing a plan. Send the ordered data schedule without waiting for server data ACKs, then clean up using the genuine Linux frontier.</p><p>Silence, ordinary resets, ICMP expiry and timeouts alone do not establish censorship.</p><details><summary>Full symbolic program record</summary><pre>${J(p)}</pre></details></section>`;
   $('downloadsvg').onclick=()=>download(`${p.id}.svg`,sequence(p),'image/svg+xml');
+  $('downloadintervalsvg').onclick=()=>download(`${p.id}_byte_intervals.svg`,intervals(p),'image/svg+xml');
 }
 
 function uText(){return 'SNI';}
